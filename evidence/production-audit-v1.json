@@ -1,0 +1,2597 @@
+{
+  "source": "https://patensify.com",
+  "generatedAt": "2026-12-16T10:36:44.781Z",
+  "method": "bounded public GET; static regex hints, not AST; same-origin only; stop on auth/rate-limit or initial network failure",
+  "status": "REVIEW_REQUIRED",
+  "halted": false,
+  "remaining": 0,
+  "records": [
+    {
+      "path": "/en/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/",
+      "contentType": "text/html",
+      "bytes": 289373,
+      "sha256": "89b59089425b552051e7c7d96f53435166e239956a5c44f7bf79e071d3d15aa7",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/pt/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/pt/",
+      "contentType": "text/html",
+      "bytes": 289731,
+      "sha256": "9c8009095ecdbc0649c304dd1d6ce3681a35ff61ac7d8e6ef772412070f003cd",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/es/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/es/",
+      "contentType": "text/html",
+      "bytes": 290123,
+      "sha256": "693bb3964f1732db0c93e7f8818d99483939badafb4d1aded4c8d97a21cf9bd9",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/pricing/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/pricing/",
+      "contentType": "text/html",
+      "bytes": 50662,
+      "sha256": "dd76726d616dafb263e9057dc51e949d6fd8a892f32181a5b8c34835d06d3b88",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/blog/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/blog/",
+      "contentType": "text/html",
+      "bytes": 43642,
+      "sha256": "712eec8bcc6c7d95b348765291f579456b06911c406f1bd70c705a8579a044a6",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/privacy/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/privacy/",
+      "contentType": "text/html",
+      "bytes": 58581,
+      "sha256": "8bf072e99e30a7ca68b568c6cb74702dc7a71fe3fa85bc471a283c5f2a409b16",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/terms/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/terms/",
+      "contentType": "text/html",
+      "bytes": 57552,
+      "sha256": "b6155f8d3376499958846c7467533fd39c035422ceb09063ac13d8d524b19171",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/data-deletion/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/data-deletion/",
+      "contentType": "text/html",
+      "bytes": 42667,
+      "sha256": "6a238f7b1a09bccac452add50c7097795c2870616739becc40f77829981f2ab0",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/instagram-vs-patensify/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/instagram-vs-patensify/",
+      "contentType": "text/html",
+      "bytes": 52669,
+      "sha256": "887a2b708b8a3c8de1600e81367cf20e8a73ac7e9477181a4191a86056bbf2ec",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/en/blog/who-engages-with-your-stories/",
+      "kind": "html",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/en/blog/who-engages-with-your-stories/",
+      "contentType": "text/html",
+      "bytes": 50026,
+      "sha256": "a8b63a3a6d8fc8af2679f7188e71f59f9a4187593c2b07eb8b370798d40ca4d3",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/robots.txt",
+      "kind": "metadata",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/robots.txt",
+      "contentType": "text/plain",
+      "bytes": 67,
+      "sha256": "e7e7d12700396fa42815a29be07c38099d84d6878959750deaab64ac3777f74a",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/sitemap.xml",
+      "kind": "metadata",
+      "via": "public route",
+      "status": 200,
+      "finalPath": "/sitemap.xml",
+      "contentType": "application/xml",
+      "bytes": 22100,
+      "sha256": "801233faa9cfead524d0b343604b5f3c77b06554728be8361f75f98027b01c6e",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "contentType": "text/css",
+      "bytes": 119206,
+      "sha256": "37bbc485a3d2e7bfb914d2941efea77e840eddd063a03ca83e292a6c7ec14ff1",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "contentType": "text/javascript",
+      "bytes": 57717,
+      "sha256": "46239ed78a9d4942dd847ca0764e073f50375bad84e0e6381acb929fbad0706e",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "contentType": "text/javascript",
+      "bytes": 2328,
+      "sha256": "a092d117ea28f6af8acf23e26a0243b51dc95eeb7a13b3b8ec2c08894089df55",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-XKyaHtl9.js",
+      "contentType": "text/javascript",
+      "bytes": 726,
+      "sha256": "548d1dbf321e7d2ae804fcc158b588706a7c52f8ca175de1490c6ccb4dbe55b7",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DwnYu8HN.js",
+      "contentType": "text/javascript",
+      "bytes": 231205,
+      "sha256": "953e12341c29681bfd9dd456a69beba3368d2cc512726119024c6e0583025ef1",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-IZKR54zF.js",
+      "contentType": "text/javascript",
+      "bytes": 77710,
+      "sha256": "e3c47b9a46db06fa5a78cfda2551302f927a0a3afa8028b8d4ed8039c19844f3",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-WoHh6q_r.js",
+      "contentType": "text/javascript",
+      "bytes": 99806,
+      "sha256": "7a7e972720b33110e67ab743235defa20c71c37e078424265422285456babf48",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DK4qnhnC.js",
+      "contentType": "text/javascript",
+      "bytes": 1412,
+      "sha256": "f50ab92d3f946d39a149a355c3c60438713d2c7c45f75c2a62130898d8483ff0",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-CoDiWo7h.js",
+      "contentType": "text/javascript",
+      "bytes": 12461,
+      "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-BBd7kMgF.js",
+      "contentType": "text/javascript",
+      "bytes": 18976,
+      "sha256": "7e0e29f09cd9e527da78fec6a13ee83ccb16cf29fd54dc133c04f7d3702af48b",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-B4EmxHEf.js",
+      "contentType": "text/javascript",
+      "bytes": 5262,
+      "sha256": "cf06e6e4fabee324a92a9b7e54a7119b2f498bf4362cf8f3c594dbeff816057f",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "kind": "css",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "contentType": "text/css",
+      "bytes": 111926,
+      "sha256": "1cea154a98d3dbdce2c3db47718ab3184dbf1dba3e865f26f2a1998d1db02229",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "contentType": "text/javascript",
+      "bytes": 57717,
+      "sha256": "b0dcbddf1b5af77084de27d0836ae2561060c0110e0d2133dee02c6ca9209386",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "contentType": "text/javascript",
+      "bytes": 2323,
+      "sha256": "2f6a815a9e0f8e5a44089f9104c9c6d89329fd05df296fe809cb719c697950c6",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-BqROzT7W.js",
+      "contentType": "text/javascript",
+      "bytes": 231205,
+      "sha256": "953e12341c29681bfd9dd456a69beba3368d2cc512726119024c6e0583025ef1",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-CuaQWdXE.js",
+      "contentType": "text/javascript",
+      "bytes": 100020,
+      "sha256": "61ffaad3b1260f0aa1beadce99b3ee468bb4600b9c0019fa4b504b87e93b0af4",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DatwIIX-.js",
+      "contentType": "text/javascript",
+      "bytes": 1412,
+      "sha256": "c931545ad52dccbb63cc6c0f8e64618975192151dcd3ee9d1fff04f60a8c3c77",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-zpag63UI.js",
+      "contentType": "text/javascript",
+      "bytes": 12461,
+      "sha256": "dc8989794eddced3410196d72ba13ec37106d5357e2770504fc4b60012cdaeb8",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-CWOSDezz.js",
+      "contentType": "text/javascript",
+      "bytes": 19011,
+      "sha256": "307375cef648ca3334ef570fb3c1467ccdd031702d1a329dd7a2825e39034412",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-BEeILEJn.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-BEeILEJn.js",
+      "contentType": "text/javascript",
+      "bytes": 5286,
+      "sha256": "f39b39ad1b592a6ecc72ed1448df5dcce8c41d737947c800848a9133eef0002a",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "contentType": "text/javascript",
+      "bytes": 57717,
+      "sha256": "b2438ff66674ae5e0f1a7be1ad9f999a3f451f4e53995a6803393b2cf91eb317",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "contentType": "text/javascript",
+      "bytes": 2333,
+      "sha256": "de204c9e144c43dddd39dd8c744a1d129d90607ec4f3a3cddb237d1c7e78c082",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "contentType": "text/javascript",
+      "bytes": 100244,
+      "sha256": "97e0b3587b87994e328a5cdeabfce3fd62e463bbfbae49c3054e3460938af170",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-Gjjoho9-.js",
+      "contentType": "text/javascript",
+      "bytes": 19002,
+      "sha256": "4c43a55d055892a8ae06a13a5b02429ca68f78612e773f513115aefd4e0143fe",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DvXabTXh.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DvXabTXh.js",
+      "contentType": "text/javascript",
+      "bytes": 5311,
+      "sha256": "41005a7a0af64a1b0fa0ad1e21183322cbadb562a20eaba59621c9bdd1ee802e",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "contentType": "text/javascript",
+      "bytes": 2323,
+      "sha256": "c13e6c92e3ef6c74555ee02a63d5acd6d238a556e7bd552ef263abac00ea7dcb",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-C5BvjGMG.js",
+      "contentType": "text/javascript",
+      "bytes": 6274,
+      "sha256": "b9b0c944e8d659b7f8930ddb28f0779020feab30af7dcb1418cac076b651749b",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-D65cwwb2.js",
+      "contentType": "text/javascript",
+      "bytes": 113,
+      "sha256": "d13ba08de01188bd53f4a8afa8dec73763f3709daae11cfcf53c95df7091280f",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-CpaGWKkk.js",
+      "contentType": "text/javascript",
+      "bytes": 220,
+      "sha256": "8535cf445295ee7539d4a377a424156ac518bc6e05c55a6ad732d829d88072df",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "contentType": "text/javascript",
+      "bytes": 2328,
+      "sha256": "41b9e4f5cb7c065e5ecccb92648f360bd5d4020e54adb07722b264bf6301d308",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DyFi9cGi.js",
+      "contentType": "text/javascript",
+      "bytes": 2049,
+      "sha256": "ac335ff6810c1c27b5a0ce4b99522f98069c121b8b29fe6560b1bcc07e723158",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-MfIoD94V.js",
+      "contentType": "text/javascript",
+      "bytes": 1673,
+      "sha256": "1db698a6bc9eaf8ca0fb3e9c816ee169bcd0d607f94cfa677d17e4643c19f841",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "contentType": "text/javascript",
+      "bytes": 2322,
+      "sha256": "6add1693d4ec76efc11192334a2aff7519d3ad69ec0bbc71ada7165334debbe0",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "contentType": "text/javascript",
+      "bytes": 101264,
+      "sha256": "7cf5e587f5de337f3a679975599fe30f437f43827cc1fa9a3a60dbdbe835ebba",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-wm5vYaCW.js",
+      "contentType": "text/javascript",
+      "bytes": 154,
+      "sha256": "c5c87b1af777760efc33199825510e4f3db9c14bc0833175be3d604d3a1dac75",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "contentType": "text/javascript",
+      "bytes": 2314,
+      "sha256": "3645d48e8fec87433468b171d7202b24a70e7cbf7819aa1f06d6a8e642f4eaa4",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "contentType": "text/javascript",
+      "bytes": 2334,
+      "sha256": "534c8b743d0590b7420ec6ad9b360610c35f0b3da5f1194c8653df14a515c2cb",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "contentType": "text/javascript",
+      "bytes": 2390,
+      "sha256": "c72f1917ff6177bf031f85e15d61892e0989a5cdca36e2fce50a0be688d78496",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "contentType": "text/javascript",
+      "bytes": 7417,
+      "sha256": "fbe38300c550f402bb065f89ca70e69f25e072a9d60a1c71b16ee7be54c1e41a",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "contentType": "text/javascript",
+      "bytes": 6156,
+      "sha256": "fb6f6b7671dbf559cff1917504765f5f48b1146ca81dfc1354c93630272d0662",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "js",
+      "via": "html asset",
+      "status": 200,
+      "finalPath": "/assets/chunks/chunk-DzAbGKiH.js",
+      "contentType": "text/javascript",
+      "bytes": 7265,
+      "sha256": "a3d43c5902e65f678e83f814be6b0c2bf8ee90354038a835428e19767124a1a1",
+      "result": "FETCHED"
+    },
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.BDF5NE9J.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/entry-client-routing.BDF5NE9J.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en.BJ_THZcX.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en.BJ_THZcX.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-XKyaHtl9.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-XKyaHtl9.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DwnYu8HN.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DwnYu8HN.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-IZKR54zF.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-IZKR54zF.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-WoHh6q_r.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-WoHh6q_r.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DK4qnhnC.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DK4qnhnC.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-CoDiWo7h.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-CoDiWo7h.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-BBd7kMgF.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-BBd7kMgF.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-B4EmxHEf.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-B4EmxHEf.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.BtIN-vYo.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/entry-client-routing.BtIN-vYo.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_pt.BZggCwnI.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_pt.BZggCwnI.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-BqROzT7W.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-BqROzT7W.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-CuaQWdXE.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-CuaQWdXE.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DatwIIX-.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DatwIIX-.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-zpag63UI.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-zpag63UI.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-CWOSDezz.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-CWOSDezz.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-BEeILEJn.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-BEeILEJn.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.D1jHtGTY.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/entry-client-routing.D1jHtGTY.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_es.C1yKarQk.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_es.C1yKarQk.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-Dc0a6xfT.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-Dc0a6xfT.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-Gjjoho9-.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-Gjjoho9-.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DvXabTXh.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DvXabTXh.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-C5BvjGMG.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-C5BvjGMG.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-D65cwwb2.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-D65cwwb2.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-CpaGWKkk.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-CpaGWKkk.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_blog.CtIIQFRE.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_blog.CtIIQFRE.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DyFi9cGi.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DyFi9cGi.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-MfIoD94V.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-MfIoD94V.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-Vy7-RAsU.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-Vy7-RAsU.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-wm5vYaCW.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-wm5vYaCW.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_terms.07Fw_kuY.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_terms.07Fw_kuY.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-C0Cqkpn1.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-C0Cqkpn1.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    },
+    {
+      "path": "/assets/chunks/chunk-DzAbGKiH.js.map",
+      "kind": "map",
+      "via": "standard sibling",
+      "status": 404,
+      "finalPath": "/assets/chunks/chunk-DzAbGKiH.js.map",
+      "contentType": "text/html",
+      "result": "HTTP_ERROR"
+    }
+  ],
+  "edges": [
+    {
+      "from": "/en/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/pt/",
+      "to": "/assets/chunks/chunk-BEeILEJn.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/es/",
+      "to": "/assets/chunks/chunk-DvXabTXh.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/pricing/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/",
+      "to": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/privacy/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/terms/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/data-deletion/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/instagram-vs-patensify/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "kind": "css",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/en/blog/who-engages-with-your-stories/",
+      "to": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "js",
+      "via": "html asset"
+    },
+    {
+      "from": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "to": "/assets/entries/entry-client-routing.BDF5NE9J.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "to": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "to": "/assets/entries/src_pages_en.BJ_THZcX.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-XKyaHtl9.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DwnYu8HN.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DwnYu8HN.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DwnYu8HN.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-IZKR54zF.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "to": "/assets/chunks/chunk-WoHh6q_r.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DK4qnhnC.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DK4qnhnC.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DK4qnhnC.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "to": "/assets/chunks/chunk-CoDiWo7h.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-B4EmxHEf.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-B4EmxHEf.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-B4EmxHEf.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "to": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "to": "/assets/entries/entry-client-routing.BtIN-vYo.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "to": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "to": "/assets/entries/src_pages_pt.BZggCwnI.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-BqROzT7W.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BqROzT7W.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BqROzT7W.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-BEeILEJn.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "to": "/assets/chunks/chunk-CuaQWdXE.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DatwIIX-.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DatwIIX-.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DatwIIX-.js",
+      "to": "/assets/chunks/chunk-DatwIIX-.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "to": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "to": "/assets/chunks/chunk-zpag63UI.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "to": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "to": "/assets/chunks/chunk-CWOSDezz.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-BEeILEJn.js",
+      "to": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BEeILEJn.js",
+      "to": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-BEeILEJn.js",
+      "to": "/assets/chunks/chunk-BEeILEJn.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "to": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "to": "/assets/entries/entry-client-routing.D1jHtGTY.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "to": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "to": "/assets/entries/src_pages_es.C1yKarQk.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-DvXabTXh.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "to": "/assets/chunks/chunk-Dc0a6xfT.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "to": "/assets/chunks/chunk-Gjjoho9-.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DvXabTXh.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DvXabTXh.js",
+      "to": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DvXabTXh.js",
+      "to": "/assets/chunks/chunk-DvXabTXh.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "to": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "to": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "to": "/assets/chunks/chunk-C5BvjGMG.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-D65cwwb2.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-D65cwwb2.js",
+      "to": "/assets/chunks/chunk-D65cwwb2.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-CpaGWKkk.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CpaGWKkk.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-CpaGWKkk.js",
+      "to": "/assets/chunks/chunk-CpaGWKkk.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "to": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "to": "/assets/entries/src_pages_en_blog.CtIIQFRE.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "to": "/assets/chunks/chunk-DyFi9cGi.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-MfIoD94V.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-MfIoD94V.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-MfIoD94V.js",
+      "to": "/assets/chunks/chunk-MfIoD94V.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "to": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-wm5vYaCW.js",
+      "to": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-wm5vYaCW.js",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "to": "/assets/entries/src_pages_en_terms.07Fw_kuY.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "to": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "to": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "to": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "to": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "to": "/assets/chunks/chunk-C0Cqkpn1.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "to": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "to": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-XKyaHtl9.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "js",
+      "via": "static string import heuristic"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "to": "/assets/chunks/chunk-DzAbGKiH.js.map",
+      "kind": "map",
+      "via": "standard sibling"
+    }
+  ],
+  "validMaps": 0,
+  "limitations": [
+    "No raw bytes, source contents, URL queries or credentials are exported.",
+    "Map validation is structural, not proof of mapping accuracy.",
+    "No runtime imports or framework identity are established by regex alone.",
+    "A failed lookup does not prove absence."
+  ]
+}

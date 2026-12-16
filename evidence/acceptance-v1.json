@@ -7,7 +7,8 @@
     "unitPassed": 7,
     "unitFailed": 0,
     "prototypeBuild": "PASS",
-    "viteCandidate": "6.4.1"
+    "viteCandidate": "6.4.1",
+    "reproducibleCandidateBuild": "PASS_8_OF_8"
   },
   "artifacts": {
     "production": {
@@ -59,15 +60,24 @@
   },
   "originalFramework": {
     "status": "INFERRED_HOLD",
-    "candidate": "Vike/Vite-style client routing based on filenames only"
+    "vikeEvidence": false,
+    "viteEvidence": true,
+    "reactEvidence": false,
+    "baselineMatched": 2,
+    "exactVersion": "HOLD"
   },
   "originalModules": "HOLD",
   "apiParity": "HOLD",
   "browserParity": "NOT_RUN",
   "lockfile": {
-    "status": "VERIFIED_ARTIFACT_NOT_YET_TRACKED",
+    "status": "TRACKED_CANDIDATE_VERIFIED_WITH_NPM_CI",
     "bytes": 63235,
     "packages": 124
   },
-  "deployment": "NONE"
+  "deployment": "NONE",
+  "evidenceFiles": {
+    "production": "evidence/production-audit-v1.json",
+    "framework": "evidence/framework-v11.json"
+  },
+  "promotionRun": "49777402468"
 }

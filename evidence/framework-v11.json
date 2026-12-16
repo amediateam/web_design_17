@@ -1,0 +1,68 @@
+{
+  "records": [
+    {
+      "path": "/en/",
+      "baselineSha256": "89b59089425b552051e7c7d96f53435166e239956a5c44f7bf79e071d3d15aa7",
+      "status": 200,
+      "sha256": "a919eaee700053f4f8c73530cc3f3f8f0679773086ccc90c2090336da6aa07cd",
+      "baselineMatch": false,
+      "bytes": 289373,
+      "markers": {
+        "vike": false,
+        "vitePluginSSR": false,
+        "vitePreload": false,
+        "pageContext": true,
+        "pageContextScript": true,
+        "react": false,
+        "hydrateRoot": false,
+        "next": false,
+        "reactRouter": false
+      }
+    },
+    {
+      "path": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "baselineSha256": "46239ed78a9d4942dd847ca0764e073f50375bad84e0e6381acb929fbad0706e",
+      "status": 200,
+      "sha256": "46239ed78a9d4942dd847ca0764e073f50375bad84e0e6381acb929fbad0706e",
+      "baselineMatch": true,
+      "bytes": 57717,
+      "markers": {
+        "vike": true,
+        "vitePluginSSR": false,
+        "vitePreload": true,
+        "pageContext": false,
+        "pageContextScript": false,
+        "react": false,
+        "hydrateRoot": false,
+        "next": false,
+        "reactRouter": false
+      }
+    },
+    {
+      "path": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "baselineSha256": "a092d117ea28f6af8acf23e26a0243b51dc95eeb7a13b3b8ec2c08894089df55",
+      "status": 200,
+      "sha256": "a092d117ea28f6af8acf23e26a0243b51dc95eeb7a13b3b8ec2c08894089df55",
+      "baselineMatch": true,
+      "bytes": 2328,
+      "markers": {
+        "vike": true,
+        "vitePluginSSR": false,
+        "vitePreload": false,
+        "pageContext": false,
+        "pageContextScript": false,
+        "react": false,
+        "hydrateRoot": false,
+        "next": false,
+        "reactRouter": false
+      }
+    }
+  ],
+  "stopped": false,
+  "baselineMatched": 2,
+  "vikeEvidence": false,
+  "viteEvidence": true,
+  "reactEvidence": false,
+  "status": "INFERRED_HOLD",
+  "limitations": "Marker evidence, not exact version or source recovery; no raw body stored. Changed bytes are excluded from historical attribution."
+}
