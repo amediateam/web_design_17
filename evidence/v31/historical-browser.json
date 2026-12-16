@@ -1,0 +1,744 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "rows": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "network": {
+        "blocked": 2,
+        "documents": 1,
+        "scripts": 16
+      },
+      "errors": [
+        {
+          "kind": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b"
+        }
+      ],
+      "status": 200,
+      "initial": {
+        "path": "/en/",
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "scrollHeight": 20648,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 340,
+            "y": 187,
+            "w": 760,
+            "h": 130
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 68
+        },
+        "footer": {
+          "x": 0,
+          "y": 19985,
+          "w": 1440,
+          "h": 663
+        },
+        "reactContainerCount": 0,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "interactive",
+        "navEntries": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "width": 1440,
+        "height": 900,
+        "documentWidth": 1440,
+        "scrollHeight": 20379,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 409,
+            "y": 187,
+            "w": 623,
+            "h": 130
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 68
+        },
+        "footer": {
+          "x": 0,
+          "y": 19716,
+          "w": 1440,
+          "h": 663
+        },
+        "reactContainerCount": 1,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "complete",
+        "navEntries": 1
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "path": "/en/",
+          "width": 1440,
+          "height": 900,
+          "documentWidth": 1440,
+          "scrollHeight": 20973,
+          "scrollY": 972,
+          "h1": [
+            {
+              "x": 409,
+              "y": -817,
+              "w": 623,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "footer": {
+            "x": 0,
+            "y": 19338,
+            "w": 1440,
+            "h": 663
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.5,
+          "path": "/en/",
+          "width": 1440,
+          "height": 900,
+          "documentWidth": 1440,
+          "scrollHeight": 20973,
+          "scrollY": 2907,
+          "h1": [
+            {
+              "x": 409,
+              "y": -2752,
+              "w": 623,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "footer": {
+            "x": 0,
+            "y": 17403,
+            "w": 1440,
+            "h": 663
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.75,
+          "path": "/en/",
+          "width": 1440,
+          "height": 900,
+          "documentWidth": 1440,
+          "scrollHeight": 20685,
+          "scrollY": 5459,
+          "h1": [
+            {
+              "x": 409,
+              "y": -5304,
+              "w": 623,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "footer": {
+            "x": 0,
+            "y": 14563,
+            "w": 1440,
+            "h": 663
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 1,
+          "path": "/en/",
+          "width": 1440,
+          "height": 900,
+          "documentWidth": 1440,
+          "scrollHeight": 15699,
+          "scrollY": 8177,
+          "h1": [
+            {
+              "x": 409,
+              "y": -8022,
+              "w": 623,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "footer": {
+            "x": 0,
+            "y": 6859,
+            "w": 1440,
+            "h": 663
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        }
+      ],
+      "faq": {
+        "status": "NO_NATIVE_DETAILS"
+      },
+      "navigation": {
+        "from": "/en/",
+        "to": "/en/pricing/",
+        "sameDocument": true,
+        "after": {
+          "path": "/en/pricing/",
+          "width": 1440,
+          "height": 900,
+          "documentWidth": 1440,
+          "scrollHeight": 2354,
+          "scrollY": 53,
+          "h1": [
+            {
+              "x": 401,
+              "y": 75,
+              "w": 638,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "footer": {
+            "x": 0,
+            "y": 1639,
+            "w": 1440,
+            "h": 663
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 27,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        }
+      },
+      "result": "OBSERVED"
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "network": {
+        "blocked": 2,
+        "documents": 1,
+        "scripts": 12
+      },
+      "errors": [],
+      "status": 200,
+      "initial": {
+        "path": "/en/",
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "scrollHeight": 22892,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 132,
+            "y": 262,
+            "w": 503,
+            "h": 104
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 76
+        },
+        "footer": {
+          "x": 0,
+          "y": 22343,
+          "w": 768,
+          "h": 549
+        },
+        "reactContainerCount": 0,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "interactive",
+        "navEntries": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "width": 768,
+        "height": 1024,
+        "documentWidth": 768,
+        "scrollHeight": 22892,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 132,
+            "y": 262,
+            "w": 503,
+            "h": 104
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 76
+        },
+        "footer": {
+          "x": 0,
+          "y": 22343,
+          "w": 768,
+          "h": 549
+        },
+        "reactContainerCount": 1,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "complete",
+        "navEntries": 1
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "path": "/en/",
+          "width": 768,
+          "height": 1024,
+          "documentWidth": 768,
+          "scrollHeight": 23568,
+          "scrollY": 1267,
+          "h1": [
+            {
+              "x": 132,
+              "y": -1037,
+              "w": 503,
+              "h": 104
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 21752,
+            "w": 768,
+            "h": 549
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.5,
+          "path": "/en/",
+          "width": 768,
+          "height": 1024,
+          "documentWidth": 768,
+          "scrollHeight": 23568,
+          "scrollY": 3729,
+          "h1": [
+            {
+              "x": 132,
+              "y": -3499,
+              "w": 503,
+              "h": 104
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 19290,
+            "w": 768,
+            "h": 549
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.75,
+          "path": "/en/",
+          "width": 768,
+          "height": 1024,
+          "documentWidth": 768,
+          "scrollHeight": 17567,
+          "scrollY": 7313,
+          "h1": [
+            {
+              "x": 132,
+              "y": -7083,
+              "w": 503,
+              "h": 104
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 9705,
+            "w": 768,
+            "h": 549
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 1,
+          "path": "/en/",
+          "width": 768,
+          "height": 1024,
+          "documentWidth": 768,
+          "scrollHeight": 17567,
+          "scrollY": 9497,
+          "h1": [
+            {
+              "x": 132,
+              "y": -9267,
+              "w": 503,
+              "h": 104
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 768,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 7521,
+            "w": 768,
+            "h": 549
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        }
+      ],
+      "faq": {
+        "status": "NO_NATIVE_DETAILS"
+      },
+      "result": "ERROR",
+      "error": {
+        "kind": "TimeoutError",
+        "digest": "98f77a56d720d6f096a1f42e81afc21c5d1f7327b3616983e68207184d1573fa"
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "network": {
+        "blocked": 2,
+        "documents": 1,
+        "scripts": 12
+      },
+      "errors": [],
+      "status": 200,
+      "initial": {
+        "path": "/en/",
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "scrollHeight": 14803,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 54,
+            "y": 205,
+            "w": 282,
+            "h": 58
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        },
+        "footer": {
+          "x": 0,
+          "y": 13803,
+          "w": 390,
+          "h": 1000
+        },
+        "reactContainerCount": 0,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "interactive",
+        "navEntries": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "width": 390,
+        "height": 844,
+        "documentWidth": 390,
+        "scrollHeight": 14803,
+        "scrollY": 0,
+        "h1": [
+          {
+            "x": 54,
+            "y": 205,
+            "w": 282,
+            "h": 58
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        },
+        "footer": {
+          "x": 0,
+          "y": 13803,
+          "w": 390,
+          "h": 1000
+        },
+        "reactContainerCount": 1,
+        "pageContextPresent": true,
+        "links": 28,
+        "details": 0,
+        "readyState": "complete",
+        "navEntries": 1
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "path": "/en/",
+          "width": 390,
+          "height": 844,
+          "documentWidth": 390,
+          "scrollHeight": 14803,
+          "scrollY": 697,
+          "h1": [
+            {
+              "x": 54,
+              "y": -514,
+              "w": 282,
+              "h": 58
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 13106,
+            "w": 390,
+            "h": 1000
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.5,
+          "path": "/en/",
+          "width": 390,
+          "height": 844,
+          "documentWidth": 390,
+          "scrollHeight": 14803,
+          "scrollY": 2041,
+          "h1": [
+            {
+              "x": 54,
+              "y": -1868,
+              "w": 282,
+              "h": 58
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 11762,
+            "w": 390,
+            "h": 1000
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 0.75,
+          "path": "/en/",
+          "width": 390,
+          "height": 844,
+          "documentWidth": 390,
+          "scrollHeight": 14803,
+          "scrollY": 3882,
+          "h1": [
+            {
+              "x": 54,
+              "y": -3709,
+              "w": 282,
+              "h": 58
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 9921,
+            "w": 390,
+            "h": 1000
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        },
+        {
+          "fraction": 1,
+          "path": "/en/",
+          "width": 390,
+          "height": 844,
+          "documentWidth": 390,
+          "scrollHeight": 14803,
+          "scrollY": 6420,
+          "h1": [
+            {
+              "x": 54,
+              "y": -6247,
+              "w": 282,
+              "h": 58
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 390,
+            "h": 76
+          },
+          "footer": {
+            "x": 0,
+            "y": 7383,
+            "w": 390,
+            "h": 1000
+          },
+          "reactContainerCount": 1,
+          "pageContextPresent": true,
+          "links": 28,
+          "details": 0,
+          "readyState": "complete",
+          "navEntries": 1
+        }
+      ],
+      "faq": {
+        "status": "NO_NATIVE_DETAILS"
+      },
+      "result": "ERROR",
+      "error": {
+        "kind": "TimeoutError",
+        "digest": "98f77a56d720d6f096a1f42e81afc21c5d1f7327b3616983e68207184d1573fa"
+      }
+    }
+  ],
+  "stop": null,
+  "limitations": [
+    "Third-party and mutation/auth/API traffic blocked; this is a restricted public observation, not unrestricted parity.",
+    "React container property is a runtime presence indicator, not exact hydrateRoot call timing.",
+    "No screenshots or private data collected."
+  ]
+}

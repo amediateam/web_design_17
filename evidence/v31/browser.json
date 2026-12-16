@@ -1,0 +1,1434 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "rows": [
+    {
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "errors": [
+        {
+          "phase": "navigation",
+          "kind": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "category": "OTHER",
+          "stackFrames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "stages": {},
+      "http": 200,
+      "initial": {
+        "path": "/en/",
+        "y": 0,
+        "height": 20379,
+        "width": 1440,
+        "docWidth": 1440,
+        "h1": [
+          {
+            "x": 409,
+            "y": 187,
+            "w": 623,
+            "h": 130
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 68
+        },
+        "react": 0,
+        "context": true,
+        "nav": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "y": 0,
+        "height": 20379,
+        "width": 1440,
+        "docWidth": 1440,
+        "h1": [
+          {
+            "x": 409,
+            "y": 187,
+            "w": 623,
+            "h": 130
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 1440,
+          "h": 68
+        },
+        "react": 1,
+        "context": true,
+        "nav": 1
+      },
+      "pricing": {
+        "total": 3,
+        "initialVisible": 2,
+        "result": "OBSERVED",
+        "sameDocument": true,
+        "after": {
+          "path": "/en/pricing/",
+          "y": 0,
+          "height": 2354,
+          "width": 1440,
+          "docWidth": 1440,
+          "h1": [
+            {
+              "x": 401,
+              "y": 128,
+              "w": 638,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "react": 1,
+          "context": true,
+          "nav": 1
+        },
+        "back": {
+          "path": "/en/",
+          "y": 0,
+          "height": 20379,
+          "width": 1440,
+          "docWidth": 1440,
+          "h1": [
+            {
+              "x": 409,
+              "y": 187,
+              "w": 623,
+              "h": 130
+            }
+          ],
+          "header": {
+            "x": 0,
+            "y": 0,
+            "w": 1440,
+            "h": 68
+          },
+          "react": 1,
+          "context": true,
+          "nav": 1
+        }
+      },
+      "faq": {
+        "status": "TOGGLE_OBSERVED",
+        "before": {
+          "expanded": "true",
+          "open": null
+        },
+        "after": {
+          "expanded": "false",
+          "open": null
+        },
+        "restored": {
+          "expanded": "true",
+          "open": null
+        },
+        "candidates": [
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": true,
+            "inFaq": false,
+            "inHeader": true,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": false,
+            "inHeader": false,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "true",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "target": 4786,
+          "samples": [
+            {
+              "y": 17967,
+              "height": 20046
+            },
+            {
+              "y": 14160,
+              "height": 15060
+            },
+            {
+              "y": 13651,
+              "height": 15060
+            },
+            {
+              "y": 10401,
+              "height": 15060
+            },
+            {
+              "y": 7064,
+              "height": 14772
+            },
+            {
+              "y": 5335,
+              "height": 15366
+            },
+            {
+              "y": 4786,
+              "height": 15366
+            },
+            {
+              "y": 4786,
+              "height": 15366
+            },
+            {
+              "y": 4786,
+              "height": 15366
+            },
+            {
+              "y": 4786,
+              "height": 15366
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 4786,
+            "height": 15366,
+            "width": 1440,
+            "docWidth": 1440,
+            "h1": [
+              {
+                "x": 409,
+                "y": -4631,
+                "w": 623,
+                "h": 130
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 68
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.5,
+          "target": 7233,
+          "samples": [
+            {
+              "y": 4830,
+              "height": 15366
+            },
+            {
+              "y": 5072,
+              "height": 15366
+            },
+            {
+              "y": 5525,
+              "height": 15366
+            },
+            {
+              "y": 6110,
+              "height": 15366
+            },
+            {
+              "y": 6666,
+              "height": 15366
+            },
+            {
+              "y": 7096,
+              "height": 15366
+            },
+            {
+              "y": 7230,
+              "height": 15366
+            },
+            {
+              "y": 7233,
+              "height": 15366
+            },
+            {
+              "y": 7233,
+              "height": 15366
+            },
+            {
+              "y": 7233,
+              "height": 15366
+            },
+            {
+              "y": 7233,
+              "height": 15366
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 7233,
+            "height": 15366,
+            "width": 1440,
+            "docWidth": 1440,
+            "h1": [
+              {
+                "x": 409,
+                "y": -7078,
+                "w": 623,
+                "h": 130
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 68
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.75,
+          "target": 10850,
+          "samples": [
+            {
+              "y": 7335,
+              "height": 15366
+            },
+            {
+              "y": 7747,
+              "height": 15366
+            },
+            {
+              "y": 8461,
+              "height": 15366
+            },
+            {
+              "y": 9337,
+              "height": 15366
+            },
+            {
+              "y": 10128,
+              "height": 15366
+            },
+            {
+              "y": 10702,
+              "height": 15366
+            },
+            {
+              "y": 10850,
+              "height": 15366
+            },
+            {
+              "y": 10850,
+              "height": 15366
+            },
+            {
+              "y": 10850,
+              "height": 15366
+            },
+            {
+              "y": 10850,
+              "height": 15366
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 10850,
+            "height": 15366,
+            "width": 1440,
+            "docWidth": 1440,
+            "h1": [
+              {
+                "x": 409,
+                "y": -10695,
+                "w": 623,
+                "h": 130
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 68
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 1,
+          "target": 14466,
+          "samples": [
+            {
+              "y": 10952,
+              "height": 15366
+            },
+            {
+              "y": 11364,
+              "height": 15366
+            },
+            {
+              "y": 12078,
+              "height": 15366
+            },
+            {
+              "y": 13097,
+              "height": 15366
+            },
+            {
+              "y": 13852,
+              "height": 15366
+            },
+            {
+              "y": 14318,
+              "height": 15366
+            },
+            {
+              "y": 14466,
+              "height": 15366
+            },
+            {
+              "y": 14466,
+              "height": 15366
+            },
+            {
+              "y": 14466,
+              "height": 15366
+            },
+            {
+              "y": 14466,
+              "height": 15366
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 14466,
+            "height": 15366,
+            "width": 1440,
+            "docWidth": 1440,
+            "h1": [
+              {
+                "x": 409,
+                "y": -14311,
+                "w": 623,
+                "h": 130
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 1440,
+              "h": 68
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        }
+      ],
+      "result": "OBSERVED"
+    },
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "errors": [],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "stages": {},
+      "http": 200,
+      "initial": {
+        "path": "/en/",
+        "y": 0,
+        "height": 22892,
+        "width": 768,
+        "docWidth": 768,
+        "h1": [
+          {
+            "x": 132,
+            "y": 262,
+            "w": 503,
+            "h": 104
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 76
+        },
+        "react": 0,
+        "context": true,
+        "nav": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "y": 0,
+        "height": 22892,
+        "width": 768,
+        "docWidth": 768,
+        "h1": [
+          {
+            "x": 132,
+            "y": 262,
+            "w": 503,
+            "h": 104
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 768,
+          "h": 76
+        },
+        "react": 1,
+        "context": true,
+        "nav": 1
+      },
+      "pricing": {
+        "total": 3,
+        "initialVisible": 2,
+        "result": "ERROR",
+        "error": {
+          "kind": "TimeoutError",
+          "digest": "708bf421a081f5cde7ee0600db2b9752516cf5974e7386155e106bc682fc9b53",
+          "category": "TIMEOUT",
+          "stackFrames": []
+        }
+      },
+      "faq": {
+        "status": "TOGGLE_OBSERVED",
+        "before": {
+          "expanded": "true",
+          "open": null
+        },
+        "after": {
+          "expanded": "false",
+          "open": null
+        },
+        "restored": {
+          "expanded": "true",
+          "open": null
+        },
+        "candidates": [
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": true,
+            "inFaq": false,
+            "inHeader": true,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": false,
+            "inHeader": false,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "true",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "target": 5372,
+          "samples": [
+            {
+              "y": 20573,
+              "height": 22513
+            },
+            {
+              "y": 19281,
+              "height": 22513
+            },
+            {
+              "y": 15816,
+              "height": 16840
+            },
+            {
+              "y": 13050,
+              "height": 16840
+            },
+            {
+              "y": 9456,
+              "height": 16840
+            },
+            {
+              "y": 6506,
+              "height": 17188
+            },
+            {
+              "y": 5389,
+              "height": 17188
+            },
+            {
+              "y": 5372,
+              "height": 17188
+            },
+            {
+              "y": 5372,
+              "height": 17188
+            },
+            {
+              "y": 5372,
+              "height": 17188
+            },
+            {
+              "y": 5372,
+              "height": 17188
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 5372,
+            "height": 17188,
+            "width": 768,
+            "docWidth": 768,
+            "h1": [
+              {
+                "x": 132,
+                "y": -5142,
+                "w": 503,
+                "h": 104
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 768,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.5,
+          "target": 8082,
+          "samples": [
+            {
+              "y": 5448,
+              "height": 17188
+            },
+            {
+              "y": 5757,
+              "height": 17188
+            },
+            {
+              "y": 6292,
+              "height": 17188
+            },
+            {
+              "y": 6948,
+              "height": 17188
+            },
+            {
+              "y": 7541,
+              "height": 17188
+            },
+            {
+              "y": 7930,
+              "height": 17188
+            },
+            {
+              "y": 8079,
+              "height": 17188
+            },
+            {
+              "y": 8082,
+              "height": 17188
+            },
+            {
+              "y": 8082,
+              "height": 17188
+            },
+            {
+              "y": 8082,
+              "height": 17188
+            },
+            {
+              "y": 8082,
+              "height": 17188
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 8082,
+            "height": 17188,
+            "width": 768,
+            "docWidth": 768,
+            "h1": [
+              {
+                "x": 132,
+                "y": -7852,
+                "w": 503,
+                "h": 104
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 768,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.75,
+          "target": 12123,
+          "samples": [
+            {
+              "y": 8196,
+              "height": 17188
+            },
+            {
+              "y": 8656,
+              "height": 17188
+            },
+            {
+              "y": 9454,
+              "height": 17188
+            },
+            {
+              "y": 10594,
+              "height": 17188
+            },
+            {
+              "y": 11437,
+              "height": 17188
+            },
+            {
+              "y": 11958,
+              "height": 17188
+            },
+            {
+              "y": 12123,
+              "height": 17188
+            },
+            {
+              "y": 12123,
+              "height": 17188
+            },
+            {
+              "y": 12123,
+              "height": 17188
+            },
+            {
+              "y": 12123,
+              "height": 17188
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 12123,
+            "height": 17188,
+            "width": 768,
+            "docWidth": 768,
+            "h1": [
+              {
+                "x": 132,
+                "y": -11893,
+                "w": 503,
+                "h": 104
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 768,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 1,
+          "target": 16164,
+          "samples": [
+            {
+              "y": 12237,
+              "height": 17188
+            },
+            {
+              "y": 12697,
+              "height": 17188
+            },
+            {
+              "y": 13495,
+              "height": 17188
+            },
+            {
+              "y": 14473,
+              "height": 17188
+            },
+            {
+              "y": 15478,
+              "height": 17188
+            },
+            {
+              "y": 15999,
+              "height": 17188
+            },
+            {
+              "y": 16164,
+              "height": 17188
+            },
+            {
+              "y": 16164,
+              "height": 17188
+            },
+            {
+              "y": 16164,
+              "height": 17188
+            },
+            {
+              "y": 16164,
+              "height": 17188
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 16164,
+            "height": 17188,
+            "width": 768,
+            "docWidth": 768,
+            "h1": [
+              {
+                "x": 132,
+                "y": -15934,
+                "w": 503,
+                "h": 104
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 768,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        }
+      ],
+      "result": "OBSERVED"
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "errors": [],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "stages": {},
+      "http": 200,
+      "initial": {
+        "path": "/en/",
+        "y": 0,
+        "height": 14803,
+        "width": 390,
+        "docWidth": 390,
+        "h1": [
+          {
+            "x": 54,
+            "y": 205,
+            "w": 282,
+            "h": 58
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        },
+        "react": 0,
+        "context": true,
+        "nav": 1
+      },
+      "settled": {
+        "path": "/en/",
+        "y": 0,
+        "height": 14803,
+        "width": 390,
+        "docWidth": 390,
+        "h1": [
+          {
+            "x": 54,
+            "y": 205,
+            "w": 282,
+            "h": 58
+          }
+        ],
+        "header": {
+          "x": 0,
+          "y": 0,
+          "w": 390,
+          "h": 76
+        },
+        "react": 1,
+        "context": true,
+        "nav": 1
+      },
+      "pricing": {
+        "total": 3,
+        "initialVisible": 2,
+        "result": "ERROR",
+        "error": {
+          "kind": "TimeoutError",
+          "digest": "708bf421a081f5cde7ee0600db2b9752516cf5974e7386155e106bc682fc9b53",
+          "category": "TIMEOUT",
+          "stackFrames": []
+        }
+      },
+      "faq": {
+        "status": "TOGGLE_OBSERVED",
+        "before": {
+          "expanded": "true",
+          "open": null
+        },
+        "after": {
+          "expanded": "false",
+          "open": null
+        },
+        "restored": {
+          "expanded": "true",
+          "open": null
+        },
+        "candidates": [
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": true,
+            "inFaq": false,
+            "inHeader": true,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": false,
+            "inHeader": false,
+            "question": false
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "true",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          },
+          {
+            "tag": "BUTTON",
+            "expanded": "false",
+            "controls": false,
+            "inFaq": true,
+            "inHeader": false,
+            "question": true
+          }
+        ]
+      },
+      "scroll": [
+        {
+          "fraction": 0.25,
+          "target": 3489,
+          "samples": [
+            {
+              "y": 12366,
+              "height": 14803
+            },
+            {
+              "y": 11471,
+              "height": 14803
+            },
+            {
+              "y": 9798,
+              "height": 14803
+            },
+            {
+              "y": 7638,
+              "height": 14803
+            },
+            {
+              "y": 5294,
+              "height": 14803
+            },
+            {
+              "y": 3997,
+              "height": 14803
+            },
+            {
+              "y": 3499,
+              "height": 14803
+            },
+            {
+              "y": 3489,
+              "height": 14803
+            },
+            {
+              "y": 3489,
+              "height": 14803
+            },
+            {
+              "y": 3489,
+              "height": 14803
+            },
+            {
+              "y": 3489,
+              "height": 14803
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 3489,
+            "height": 14803,
+            "width": 390,
+            "docWidth": 390,
+            "h1": [
+              {
+                "x": 54,
+                "y": -3316,
+                "w": 282,
+                "h": 58
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.5,
+          "target": 6980,
+          "samples": [
+            {
+              "y": 3551,
+              "height": 14803
+            },
+            {
+              "y": 3897,
+              "height": 14803
+            },
+            {
+              "y": 4674,
+              "height": 14803
+            },
+            {
+              "y": 5519,
+              "height": 14803
+            },
+            {
+              "y": 6283,
+              "height": 14803
+            },
+            {
+              "y": 6784,
+              "height": 14803
+            },
+            {
+              "y": 6976,
+              "height": 14803
+            },
+            {
+              "y": 6980,
+              "height": 14803
+            },
+            {
+              "y": 6980,
+              "height": 14803
+            },
+            {
+              "y": 6980,
+              "height": 14803
+            },
+            {
+              "y": 6980,
+              "height": 14803
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 6980,
+            "height": 14803,
+            "width": 390,
+            "docWidth": 390,
+            "h1": [
+              {
+                "x": 54,
+                "y": -6807,
+                "w": 282,
+                "h": 58
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 0.75,
+          "target": 10469,
+          "samples": [
+            {
+              "y": 7042,
+              "height": 14803
+            },
+            {
+              "y": 7388,
+              "height": 14803
+            },
+            {
+              "y": 8033,
+              "height": 14803
+            },
+            {
+              "y": 8867,
+              "height": 14803
+            },
+            {
+              "y": 9772,
+              "height": 14803
+            },
+            {
+              "y": 10273,
+              "height": 14803
+            },
+            {
+              "y": 10465,
+              "height": 14803
+            },
+            {
+              "y": 10469,
+              "height": 14803
+            },
+            {
+              "y": 10469,
+              "height": 14803
+            },
+            {
+              "y": 10469,
+              "height": 14803
+            },
+            {
+              "y": 10469,
+              "height": 14803
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 10469,
+            "height": 14803,
+            "width": 390,
+            "docWidth": 390,
+            "h1": [
+              {
+                "x": 54,
+                "y": -10296,
+                "w": 282,
+                "h": 58
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        },
+        {
+          "fraction": 1,
+          "target": 13959,
+          "samples": [
+            {
+              "y": 10531,
+              "height": 14803
+            },
+            {
+              "y": 10877,
+              "height": 14803
+            },
+            {
+              "y": 11523,
+              "height": 14803
+            },
+            {
+              "y": 12357,
+              "height": 14803
+            },
+            {
+              "y": 13150,
+              "height": 14803
+            },
+            {
+              "y": 13701,
+              "height": 14803
+            },
+            {
+              "y": 13955,
+              "height": 14803
+            },
+            {
+              "y": 13959,
+              "height": 14803
+            },
+            {
+              "y": 13959,
+              "height": 14803
+            },
+            {
+              "y": 13959,
+              "height": 14803
+            },
+            {
+              "y": 13959,
+              "height": 14803
+            }
+          ],
+          "stable": true,
+          "end": {
+            "path": "/en/",
+            "y": 13959,
+            "height": 14803,
+            "width": 390,
+            "docWidth": 390,
+            "h1": [
+              {
+                "x": 54,
+                "y": -13786,
+                "w": 282,
+                "h": 58
+              }
+            ],
+            "header": {
+              "x": 0,
+              "y": 0,
+              "w": 390,
+              "h": 76
+            },
+            "react": 1,
+            "context": true,
+            "nav": 1
+          },
+          "delta": 0
+        }
+      ],
+      "result": "OBSERVED"
+    }
+  ],
+  "stop": null,
+  "limitations": [
+    "Restricted same-origin public observation; no auth/API mutations.",
+    "Visibility-checked links; menu only if explicitly labeled.",
+    "Scroll stable means sampled y/height, not animation completion.",
+    "No raw errors, text, or source code persisted."
+  ]
+}
