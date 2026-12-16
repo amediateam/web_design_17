@@ -219,6 +219,127 @@
       },
       "metadataTracking": "TRACKED_EXACT_1_OF_1",
       "candidateIntegration": "NONE"
+    },
+    "v33": {
+      "status": "IMMEDIATE_EXCEPTION_CAUSE_CONFIRMED_CLEANUP_HOLD",
+      "run": 49784459036,
+      "job": 153375796548,
+      "analysisCommit": "e2ae9534e091aaf9e95b5d87d362ffedf66b8f06",
+      "artifact": {
+        "id": 16993019456,
+        "zipSha256": "306adb115b80851a3c6d957aba8d40444e9458ac57a09077429faed8166ef036",
+        "jsonSha256": "1387bb11130e8edc9367bf0eb282f52b0fdcf7e9a7d6f5ca58fcad54d8c20516",
+        "jsonBytes": 98797,
+        "crc": "PASS"
+      },
+      "contexts": {
+        "planned": 12,
+        "attempted": 12,
+        "http200": 12,
+        "completedReturnStage": 12,
+        "instrumented": 6,
+        "uninstrumented": 6,
+        "chunkMatched": 12,
+        "accessStop": null
+      },
+      "exceptions": {
+        "total": 5,
+        "uninstrumented": 3,
+        "instrumented": 2,
+        "allHistoricalDigestMatch": true,
+        "allHistoricalStackMatch": true,
+        "allForwardPhase": true,
+        "capturedThrows": 2,
+        "capturedArgs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "canvasBitmap": [
+          0,
+          0
+        ],
+        "connected": false,
+        "route": "/en/pricing/",
+        "immediateCause": "ZERO_READBACK_WIDTH_CONFIRMED",
+        "upstreamCleanup": "HOLD",
+        "reactUnmount": "HOLD_DOM_REMOVAL_NOT_REACT_CLEANUP_PROOF",
+        "failingCanvasIdentity": "NOT_SAME_AS_OBSERVED_REMOVED_DOM_CANVASES"
+      },
+      "matrix": [
+        {
+          "dwell": 0,
+          "resize": false,
+          "errors": [
+            0,
+            0
+          ]
+        },
+        {
+          "dwell": 100,
+          "resize": false,
+          "errors": [
+            0,
+            0
+          ]
+        },
+        {
+          "dwell": 1000,
+          "resize": false,
+          "errors": [
+            1,
+            1
+          ]
+        },
+        {
+          "dwell": 2500,
+          "resize": false,
+          "errors": [
+            1,
+            0
+          ]
+        },
+        {
+          "dwell": 100,
+          "resize": true,
+          "errors": [
+            0,
+            0
+          ]
+        },
+        {
+          "dwell": 1000,
+          "resize": true,
+          "errors": [
+            1,
+            1
+          ]
+        }
+      ],
+      "observations": {
+        "snapshots": 76,
+        "readbacks": 12,
+        "successfulReadbacks": 10,
+        "failedReadbacks": 2,
+        "dropped": 0,
+        "events": 172,
+        "raf": {
+          "scheduled": 459,
+          "fired": 448,
+          "cancelled": 5,
+          "activeAtFinalSamplesSum": 6,
+          "crossRoute": 2
+        },
+        "failedAfterDomRemovalMs": [
+          8.4,
+          8.2
+        ],
+        "crossRouteRafAssociation": "BOTH_THROW_TRIALS_ONE_CROSS_ROUTE_CALLBACK_EACH; CALLBACK_ID_CAUSAL_LINK_HOLD"
+      },
+      "metadataTracking": "PENDING_EXACT_TRANSFER",
+      "candidateIntegration": "NONE",
+      "deployment": "NONE"
     }
   },
   "components": "HOLD",
