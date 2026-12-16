@@ -1,0 +1,38 @@
+name: V3 lazy graph and public browser evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v3-runtime.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  evidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          (cd evidence/v2 && sha256sum -c ../v2-artifact.sha256)
+          echo 'f3bb64de4b1ab9231e433b00950accdcd8f7135a9aa98f59d8c3f2fb40ef6a28  evidence/production-audit-v1.json' | sha256sum -c -
+          npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: sha256sum -c evidence/v11-candidate.sha256
+      - run: node scripts/v3-dependencies.mjs
+      - name: Isolated Playwright setup
+        run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install --with-deps chromium
+      - run: node scripts/v3-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-runtime-metadata
+          path: evidence/v3/
+          if-no-files-found: error

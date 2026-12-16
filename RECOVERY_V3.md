@@ -1,0 +1,6 @@
+# PATENSIFY V3 — Deep lazy dependencies and runtime evidence
+Baseline 6ae3594a685b48f814399c7660ff01e3a7a2f955. Preserve V1/V2 evidence, 15 baseline tests, eight candidate build hashes, and lockfile. No SourceMap re-probing or access bypass.
+## Method
+129 unique V2 AST targets, breadth-first bounded at 220 newly discovered assets. Only literal same-origin JS/CSS paths are eligible. Stop on authentication/forbidden/rate-limit, redirects or network failure. Five targeted known CSS/runtime probes; three prospective EN HTML fingerprints. No raw source retained. Versions attributed only when explicitly labeled; version properties otherwise candidates. CSS width range and colon syntax tested. Browser uses isolated pinned Playwright installation, no production dependency changes. Three viewports, public scroll, native FAQ if present, pricing navigation if matching link. No account connection or form submissions, no non-GET/HEAD traffic, no third-party requests. Metadata only.
+## Acceptance
+Pending CI. Original hydration call timing, exact framework versions, full behavior parity, component integration and visual parity remain HOLD. No public deployment. Candidate source stays unchanged unless confirmed behavioral evidence justifies a separate candidate.
