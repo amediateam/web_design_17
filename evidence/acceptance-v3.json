@@ -1,0 +1,71 @@
+{
+  "status": "PARTIAL_HOLD",
+  "baseline": "6ae3594a685b48f814399c7660ff01e3a7a2f955",
+  "analysisCommit": "4b8be93ab4dbe11c1dcb4c5fa1427cc3f37d99c8",
+  "run": 49780297192,
+  "job": 153361517690,
+  "ciConclusion": "FAILURE_BROWSER_SETUP",
+  "baselineProtection": {
+    "trackedFiles": 52,
+    "unchanged": 52,
+    "testsPassed": 21,
+    "failed": 0,
+    "buildExact": 8,
+    "v2MetadataExact": 4,
+    "sourceMapReprobes": 0
+  },
+  "staticArtifact": {
+    "id": 16991185543,
+    "sha256": "e56bf7fd9589fc2295d6a20c7b888d135ae7ea28182030e844ad25644e2f51b9",
+    "crc": "PASS",
+    "files": 5
+  },
+  "dependencies": {
+    "initial": 129,
+    "transitive": 22,
+    "attempted": 151,
+    "http200": 151,
+    "parsedJS": 151,
+    "uniqueHashes": 151,
+    "remaining": 0,
+    "depth": [
+      129,
+      16,
+      6
+    ],
+    "cumulativeJS": 190
+  },
+  "graph": {
+    "records": 777,
+    "uniquePairs": 776,
+    "static": 637,
+    "dynamic": 140
+  },
+  "pageEntryInventory": {
+    "references": 138,
+    "uniqueStems": 46,
+    "urlProof": "HOLD"
+  },
+  "probes": {
+    "historicalExact": 5,
+    "cssRangeExtraction": "PASS",
+    "htmlSamples": 3,
+    "contextDigestSame": 3,
+    "normalizedHtmlStillDifferent": 3,
+    "driftCause": "HOLD"
+  },
+  "versions": {
+    "reactCandidate": "19.2.5",
+    "attribution": "HOLD",
+    "vike": "HOLD",
+    "vite": "HOLD"
+  },
+  "browser": {
+    "status": "NOT_RUN",
+    "blocker": "Playwright 1.55.0 unsupported ubuntu26.04-x64",
+    "retry": "ubuntu-24.04"
+  },
+  "components": "HOLD",
+  "deployment": "NONE",
+  "metadataTracking": "PENDING_EXACT_TRANSFER"
+}

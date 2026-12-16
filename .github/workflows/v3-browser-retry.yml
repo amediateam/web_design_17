@@ -1,0 +1,77 @@
+name: V3 targeted browser retry and static preservation
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v3-browser-retry.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve-static:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: v3-runtime-metadata
+          run-id: '49780297192'
+          github-token: ${{ github.token }}
+          path: evidence/v3
+      - name: Verify and track static metadata
+        run: |
+          set -euo pipefail
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('evidence/acceptance-v3.json')
+          a=json.loads(p.read_text())
+          a['metadataTracking']='TRACKED_EXACT_5_OF_5'
+          p.write_text(json.dumps(a,indent=2)+'\n')
+          PY
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- evidence/v3/ evidence/acceptance-v3.json
+          git commit -m 'V3: preserve five exact static evidence files'
+          git push origin HEAD:refs/heads/recovery/production-audit
+  browser:
+    needs: preserve-static
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: v3-runtime-metadata
+          run-id: '49780297192'
+          github-token: ${{ github.token }}
+          path: evidence/v3
+      - run: |
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          npm ci --no-audit --no-fund
+      - name: Isolated Playwright setup on supported runner
+        run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v3-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v3-browser-metadata
+          path: evidence/v3/browser.json
+          if-no-files-found: warn
