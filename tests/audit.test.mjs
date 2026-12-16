@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {htmlAssets,jsImports,mapRefs,mapSummary,sameOriginUrl,sha256} from '../scripts/audit-lib.mjs';
+test('HTML script and style discovery',()=>assert.deepEqual(htmlAssets('<script type="module" src="/a.js"></script><link rel="modulepreload" href="/b.js"><link rel="stylesheet" href="/c.css"><link rel="icon" href="/favicon.ico">'),['/a.js','/b.js','/c.css']));
+test('relative imports only',()=>assert.deepEqual(jsImports('import a from "./a.js"; import("./b.js"); import x from "react";'),['./a.js','./b.js']));
+test('map markers',()=>assert.deepEqual(mapRefs('//# sourceMappingURL=a.js.map\n/*# sourceMappingURL=b.css.map */'),['a.js.map','b.css.map']));
+test('origin boundary',()=>{assert.equal(sameOriginUrl('/a.js','https://patensify.com/en/','https://patensify.com'),'https://patensify.com/a.js');assert.equal(sameOriginUrl('https://example.org/a.js','https://patensify.com/en/','https://patensify.com'),null);assert.equal(sameOriginUrl('https://x@y@patensify.com/a.js','https://patensify.com/en/','https://patensify.com'),null)});
+test('source map summaries exclude source text',()=>assert.deepEqual(mapSummary(JSON.stringify({version:3,sources:['a'],mappings:'AAAA',sourcesContent:['secret fixture']})),{format:'flat',sources:1,embeddedSources:1}));
+test('reject HTML as source map',()=>assert.throws(()=>mapSummary('<html/>')));
+test('known SHA256',()=>assert.equal(sha256('abc'),'ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad'));
