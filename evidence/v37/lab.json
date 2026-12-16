@@ -1,0 +1,809 @@
+{
+  "reactVersion": "19.1.1",
+  "rows": [
+    {
+      "name": "native attached resize, exact off-DOM readbacks",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "READ",
+            "w": 64,
+            "h": 40,
+            "offDOM": true,
+            "sha256": "b26c0101380eef94d087979fbb52e875a670a53679f35b71a28bee640e76c78d",
+            "pixels": 2560
+          }
+        ],
+        "deliveries": [
+          [
+            {
+              "w": 48,
+              "h": 32,
+              "connected": true
+            }
+          ],
+          [
+            {
+              "w": 64,
+              "h": 40,
+              "connected": true
+            }
+          ]
+        ]
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "READ",
+            "w": 64,
+            "h": 40,
+            "offDOM": true,
+            "sha256": "b26c0101380eef94d087979fbb52e875a670a53679f35b71a28bee640e76c78d",
+            "pixels": 2560
+          }
+        ],
+        "deliveries": [
+          [
+            {
+              "w": 48,
+              "h": 32,
+              "connected": true
+            }
+          ],
+          [
+            {
+              "w": 64,
+              "h": 40,
+              "connected": true
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "name": "native detached delivery before disconnect",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "deliveries": [
+          [
+            {
+              "w": 48,
+              "h": 32,
+              "connected": true
+            }
+          ],
+          [
+            {
+              "w": 0,
+              "h": 0,
+              "connected": false
+            }
+          ]
+        ],
+        "timeline": [
+          {
+            "kind": "fire",
+            "t": 234,
+            "connected": true
+          },
+          {
+            "kind": "remove",
+            "t": 240.69999999998254
+          },
+          {
+            "kind": "fire",
+            "t": 250.39999999999418,
+            "connected": false
+          },
+          {
+            "kind": "disconnect",
+            "t": 250.79999999998836
+          }
+        ]
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "deliveries": [
+          [
+            {
+              "w": 48,
+              "h": 32,
+              "connected": true
+            }
+          ],
+          [
+            {
+              "w": 0,
+              "h": 0,
+              "connected": false
+            }
+          ]
+        ],
+        "timeline": [
+          {
+            "kind": "fire",
+            "t": 267.0999999999767,
+            "connected": true
+          },
+          {
+            "kind": "remove",
+            "t": 271.29999999998836
+          },
+          {
+            "kind": "fire",
+            "t": 283.79999999998836,
+            "connected": false
+          },
+          {
+            "kind": "disconnect",
+            "t": 291.5
+          }
+        ]
+      }
+    },
+    {
+      "name": "manual observer detach",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "disconnects": 0
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "disconnects": 0
+      }
+    },
+    {
+      "name": "manual observer late",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "disconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "disconnects": 1
+      }
+    },
+    {
+      "name": "manual observer zero",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 32,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              32
+            ]
+          },
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "disconnects": 0
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "disconnects": 0
+      }
+    },
+    {
+      "name": "replacement generation, same DOM target",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "oldDisconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "oldDisconnects": 1
+      }
+    },
+    {
+      "name": "React layout cleanup, before disconnect",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "external-detach",
+            "connected": false
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "layout",
+            "connected": false
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "external-detach",
+            "connected": false
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "layout",
+            "connected": false
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      }
+    },
+    {
+      "name": "React layout cleanup, after disconnect",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": true
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "after-unmount",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": true
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "layout",
+            "connected": true
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "after-unmount",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      }
+    },
+    {
+      "name": "React passive cleanup, before disconnect",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "passive",
+            "connected": true
+          },
+          {
+            "kind": "external-detach",
+            "connected": false
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "passive",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "passive",
+            "connected": true
+          },
+          {
+            "kind": "external-detach",
+            "connected": false
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "passive",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      }
+    },
+    {
+      "name": "React passive cleanup, after disconnect",
+      "status": "PASS",
+      "baseline": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          },
+          {
+            "status": "IndexSizeError",
+            "w": 0,
+            "h": 0,
+            "offDOM": true,
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "passive",
+            "connected": true
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": true
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "passive",
+            "connected": false
+          },
+          {
+            "kind": "after-unmount",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      },
+      "candidate": {
+        "results": [
+          {
+            "status": "READ",
+            "w": 48,
+            "h": 32,
+            "offDOM": true,
+            "sha256": "9a4d0da515a8eab401bab21d2e3091d759ba5c6322c711c4122312d4cba86e70",
+            "pixels": 1536
+          }
+        ],
+        "timeline": [
+          {
+            "kind": "layout-setup",
+            "connected": true
+          },
+          {
+            "kind": "passive-setup",
+            "connected": true
+          },
+          {
+            "kind": "observer-setup",
+            "phase": "passive",
+            "connected": true
+          },
+          {
+            "kind": "layout-cleanup",
+            "connected": true
+          },
+          {
+            "kind": "passive-cleanup",
+            "connected": false
+          },
+          {
+            "kind": "observer-cleanup",
+            "phase": "passive",
+            "connected": false
+          },
+          {
+            "kind": "after-unmount",
+            "connected": false
+          }
+        ],
+        "disconnects": 1
+      }
+    }
+  ],
+  "summary": {
+    "total": 10,
+    "passed": 10,
+    "failed": 0
+  },
+  "limitations": [
+    "Native detached delivery is local browser behavior. React manual delivery after disconnect is adversarial, not evidence of native delivery after disconnect. External ancestor detach before cleanup is deliberate fixture. Candidate guard applies to observed DOM target, not off-DOM readback resource."
+  ],
+  "browserVersion": "140.0.7339.16",
+  "externalRequestsBlocked": [],
+  "pageErrors": [],
+  "scope": "INDEPENDENT_LOCAL_SYNTHETIC_NOT_ORIGINAL_CLEANUP"
+}
