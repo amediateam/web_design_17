@@ -48,23 +48,25 @@ async function race(kind,candidate){
  if(kind==='normal')f.fire(old);
  return {executed,results,cancelled:f.cancelled().length,pending:f.handles().length};
 }
-async function actualReact(candidate){
- const f=manualFrame(),mount=document.createElement('div');document.body.append(mount);const root=createRoot(mount),records=[];let last;
+async function actualReact(candidate,offDOM=false){
+ const f=manualFrame(),mount=document.createElement('div');document.body.append(mount);const root=createRoot(mount),records=[],lifecycle=[];let last,serial=0;
  function Component({width}){
   const c=useRef(null);
-  useLayoutEffect(()=>{const canvas=c.current,x=canvas.getContext('2d'),owner=candidate?createFrameOwner(f):null;
-    const fn=()=>{try{const a=[0,0,canvas.width,1];records.push(candidate?readback(x,...a).status:(x.getImageData(...a),'READ'))}catch(e){records.push(e.name)}};
+  useLayoutEffect(()=>{const canvas=offDOM?document.createElement('canvas'):c.current,resource=++serial;
+    // Layout effect owns allocation, including after the previous effect's cleanup.
+    canvas.width=width;canvas.height=8;const x=canvas.getContext('2d'),owner=candidate?createFrameOwner(f):null;
+    lifecycle.push({phase:'setup',resource,width:canvas.width,connected:canvas.isConnected});
+    const fn=()=>{const before=canvas.width;try{const a=[0,0,before,1];records.push({resource,width:before,result:candidate?readback(x,...a).status:(x.getImageData(...a),'READ')})}catch(e){records.push({resource,width:before,result:e.name})}};
     last=candidate?owner.schedule(owner.lease(),fn):f.request(fn);
-    return ()=>{if(candidate)owner.dispose();canvas.width=0};
+    return ()=>{if(candidate)owner.dispose();canvas.width=0;lifecycle.push({phase:'cleanup',resource,width:canvas.width,connected:canvas.isConnected})};
   },[width]);
   return React.createElement('canvas',{ref:c,width,height:8});
  }
  try{flushSync(()=>root.render(React.createElement(Component,{width:8})));const first=last;
  flushSync(()=>root.render(React.createElement(Component,{width:12})));const second=last;
- // The new effect owns a resized canvas; old callback deliberately arrives late.
  f.fire(first,{late:true});f.fire(second);flushSync(()=>root.render(React.createElement(Component,{width:20})));const third=last;
  flushSync(()=>root.unmount());f.fire(third,{late:true});
- return {records,cancelled:f.cancelled().length,pending:f.handles().length};
+ return {records,lifecycle,cancelled:f.cancelled().length,pending:f.handles().length};
  }finally{mount.remove()}
 }
 async function nativeRAF(candidate){
@@ -85,7 +87,7 @@ window.runLab=async()=>{
  if(kind==='resize')assert(eq(baseline.results,['IndexSizeError','READ'])&&eq(candidate.results,['READ'])&&candidate.cancelled===1,'resize race not isolated');
  if(kind==='unmount')assert(eq(baseline.results,['IndexSizeError'])&&candidate.executed===0&&candidate.cancelled===1,'unmount race not isolated');
  return {kind:'SCHEDULER',baseline,candidate}});
- await test('actual React resize/unmount cleanup with adversarial late delivery',async()=>{const baseline=await actualReact(false),candidate=await actualReact(true);assert(baseline.records.length===3&&baseline.records.includes('IndexSizeError'),'baseline missing late exception');assert(eq(candidate.records,['READ'])&&candidate.pending===0&&candidate.cancelled===2,'React cleanup candidate failed');return {kind:'REACT',baseline,candidate}});
+ for(const offDOM of [false,true])await test('actual React '+(offDOM?'off-DOM resource':'reused DOM resource')+' resize/unmount',async()=>{const baseline=await actualReact(false,offDOM),candidate=await actualReact(true,offDOM);const expected=offDOM?['IndexSizeError','READ','IndexSizeError']:['READ','READ','IndexSizeError'];assert(eq(baseline.records.map(r=>r.result),expected),'baseline lifecycle mismatch: '+JSON.stringify(baseline));assert(eq(candidate.records,[{resource:2,width:12,result:'READ'}])&&candidate.pending===0&&candidate.cancelled===2,'React cleanup candidate failed: '+JSON.stringify(candidate));assert(candidate.lifecycle.filter(e=>e.phase==='setup').map(e=>e.width).join(',')==='8,12,20','setup width restoration missing');assert(candidate.lifecycle.filter(e=>e.phase==='cleanup').every(e=>e.width===0),'cleanup not observed');return {kind:'REACT',offDOM,baseline,candidate}});
  await test('native rAF ownership and cancellation',async()=>{const baseline=await nativeRAF(false),candidate=await nativeRAF(true);assert(baseline.calls===1&&candidate.calls===1&&baseline.late===1&&candidate.late===0,'native rAF behavior mismatch');return {kind:'RAF',baseline,candidate}});
  return {reactVersion:React.version,rows,summary:{total:rows.length,passed:rows.filter(r=>r.status==='PASS').length,failed:rows.filter(r=>r.status!=='PASS').length}};
 };

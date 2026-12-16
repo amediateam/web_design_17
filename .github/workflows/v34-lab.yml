@@ -1,4 +1,4 @@
-name: V3.4 independent canvas regression lab
+name: V3.4 corrected lifecycle fixture and paired lab
 on:
   push:
     branches: [recovery/production-audit]
