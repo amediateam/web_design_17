@@ -775,7 +775,7 @@
       "originalGeneration": "HOLD_OBSERVER_EPOCH_ONLY",
       "candidateIntegration": "NONE",
       "deployment": "NONE",
-      "metadataTracking": "PENDING_EXACT_TRANSFER"
+      "metadataTracking": "TRACKED_EXACT_1_OF_1"
     }
   },
   "components": "HOLD",
