@@ -1,0 +1,17 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readback} from './readback.mjs';
+import {createFrameOwner} from './scheduler.mjs';
+import {manualFrame} from './manual-frame.mjs';
+test('zero width never invokes native readback',()=>{let calls=0;const c={getImageData(){calls++}};assert.equal(readback(c,0,0,0,1).status,'SKIPPED_ZERO_EXTENT');assert.equal(calls,0)});
+test('zero height and negative zero',()=>{const c={getImageData(){throw Error('not called')}};for(const a of [[1,0],[1,-0],[0,0]])assert.equal(readback(c,0,0,...a).status,'SKIPPED_ZERO_EXTENT')});
+test('valid arguments and return object preserved, no isConnected guard',()=>{const img={data:[1]};const c={canvas:{isConnected:false},getImageData(...a){assert.deepEqual(a,[0,555,1440,298]);return img}};assert.equal(readback(c,0,555,1440,298).image,img)});
+test('negative dimensions forwarded',()=>{const c={getImageData(...a){return a}};assert.deepEqual(readback(c,4,5,-2,-3).image,[4,5,-2,-3])});
+test('fractional and coercion remain native',()=>{const c={getImageData(...a){return a}};for(const w of [.5,'0',NaN,Infinity,4294967296])assert.equal(readback(c,0,0,w,1).image[2],w)});
+test('unrelated native error propagated by identity',()=>{const e=new Error('native');assert.throws(()=>readback({getImageData(){throw e}},0,0,1,1),x=>x===e)});
+test('active callback fires once and releases ownership',()=>{const f=manualFrame(),o=createFrameOwner(f);let n=0;const h=o.schedule(o.lease(),()=>n++);f.fire(h);f.fire(h,{late:true});assert.equal(n,1);assert.equal(o.pending(),0)});
+test('resize invalidates queued callback even with late delivery',()=>{const f=manualFrame(),o=createFrameOwner(f);const old=o.lease();let n=0;const h=o.schedule(old,()=>n++);const fresh=o.invalidate();assert.notEqual(old,fresh);assert.deepEqual(f.cancelled(),[h]);f.fire(h,{late:true});assert.equal(n,0);assert.equal(o.schedule(old,()=>n++),null);f.fire(o.schedule(fresh,()=>n++));assert.equal(n,1)});
+test('dispose cancels all handles and is idempotent',()=>{const f=manualFrame(),o=createFrameOwner(f);let n=0;const a=o.schedule(o.lease(),()=>n++),b=o.schedule(o.lease(),()=>n++);o.dispose();o.dispose();f.fire(a,{late:true});f.fire(b,{late:true});assert.equal(n,0);assert.equal(o.pending(),0);assert.deepEqual(f.cancelled(),[a,b]);assert.equal(o.schedule(null,()=>n++),null)});
+test('owner isolation and cross-owner token rejection',()=>{const f=manualFrame(),a=createFrameOwner(f),b=createFrameOwner(f);let n=0;assert.equal(a.schedule(b.lease(),()=>n++),null);const ah=a.schedule(a.lease(),()=>n++),bh=b.schedule(b.lease(),()=>n++);a.dispose();f.fire(ah,{late:true});f.fire(bh);assert.equal(n,1)});
+test('callback invalidating itself cannot enqueue with stale lease',()=>{const f=manualFrame(),o=createFrameOwner(f);let h;f.fire(o.schedule(o.lease(),(t,token)=>{o.invalidate();h=o.schedule(token,()=>{})}));assert.equal(h,null);assert.equal(o.pending(),0)});
+test('callback exception propagates unchanged; handle released',()=>{const f=manualFrame(),o=createFrameOwner(f),e=new Error('callback');const h=o.schedule(o.lease(),()=>{throw e});assert.throws(()=>f.fire(h),x=>x===e);assert.equal(o.pending(),0)});

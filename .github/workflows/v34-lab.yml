@@ -1,0 +1,43 @@
+name: V3.4 independent canvas regression lab
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v34-lab.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  laboratory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify historical evidence
+        run: |
+          for pair in 'v2 v2-artifact' 'v3 v3-static' 'v31 v31-browser' 'v32 v32-isolation' 'v33 v33-canvas'; do
+            read -r folder manifest <<< "$pair"
+            (cd "evidence/$folder" && sha256sum -c "../$manifest.sha256")
+          done
+          npm ci --no-audit --no-fund
+      - name: Protected candidate build
+        run: |
+          npm run build
+          sha256sum -c evidence/v11-candidate.sha256
+      - name: Laboratory unit tests
+        run: node --test lab/v34/unit.test.mjs
+      - name: Isolated Chromium
+        run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v34-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v34-local-lab-evidence
+          path: evidence/v34/
+          if-no-files-found: error
