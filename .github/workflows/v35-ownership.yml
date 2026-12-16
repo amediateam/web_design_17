@@ -1,0 +1,36 @@
+name: V3.5 original callback correlation
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v35-ownership.yml'
+permissions:
+  contents: read
+jobs:
+  canvas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          (cd evidence/v2 && sha256sum -c ../v2-artifact.sha256)
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          (cd evidence/v31 && sha256sum -c ../v31-browser.sha256)
+          (cd evidence/v32 && sha256sum -c ../v32-isolation.sha256)
+          (cd evidence/v33 && sha256sum -c ../v33-canvas.sha256)
+          (cd evidence/v34 && sha256sum -c ../v34-lab.sha256)
+          npm ci --no-audit --no-fund
+      - run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v35-ownership.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v35-ownership-metadata
+          path: evidence/v35/
+          if-no-files-found: error
