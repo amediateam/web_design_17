@@ -1,0 +1,62 @@
+[
+  {
+    "sample": 1,
+    "path": "/en/",
+    "status": 200,
+    "fingerprint": {
+      "sha256": "f1b11899d48f6002d28f6d67da580b238875097f732aa76e775e499bffd4ffcc",
+      "withoutContext": "0ff643b9a1d6535723017564898b82890b82765d4b9279df9e973a5c958a5d2f",
+      "withoutContextOrNonce": "0ff643b9a1d6535723017564898b82890b82765d4b9279df9e973a5c958a5d2f",
+      "context": [
+        {
+          "parse": "JSON",
+          "keyDigests": [
+            "359b41e35f385f612ea1fefd537d096415f80e4c14316cd689a5e8183ecd38db",
+            "c5dd13a6a2685e929d1ad7cdef812de538f42cdffb18d01c39cb58232b384fe0"
+          ],
+          "valueDigest": "70ad3ceff7adff1d942a1d38d9b344823f2cae754d8297412386e2f74f9e1b90"
+        }
+      ]
+    }
+  },
+  {
+    "sample": 2,
+    "path": "/en/",
+    "status": 200,
+    "fingerprint": {
+      "sha256": "974e97c50004397799454676d4d1e35fab80ea553de4b425110a87a35c9bf866",
+      "withoutContext": "1ffeb0a7f233770f496c53588c9724fbff8b7e4748b1fbe26e2bea0ebf4e5a23",
+      "withoutContextOrNonce": "1ffeb0a7f233770f496c53588c9724fbff8b7e4748b1fbe26e2bea0ebf4e5a23",
+      "context": [
+        {
+          "parse": "JSON",
+          "keyDigests": [
+            "359b41e35f385f612ea1fefd537d096415f80e4c14316cd689a5e8183ecd38db",
+            "c5dd13a6a2685e929d1ad7cdef812de538f42cdffb18d01c39cb58232b384fe0"
+          ],
+          "valueDigest": "70ad3ceff7adff1d942a1d38d9b344823f2cae754d8297412386e2f74f9e1b90"
+        }
+      ]
+    }
+  },
+  {
+    "sample": 3,
+    "path": "/en/",
+    "status": 200,
+    "fingerprint": {
+      "sha256": "554e10537358909d41c29e7a26a185483ffa8adff17194085c741d001a74171a",
+      "withoutContext": "57b1504e170fb45ecb6443f30c1625e8ff93d5fe0d806f1c3e747591df745037",
+      "withoutContextOrNonce": "57b1504e170fb45ecb6443f30c1625e8ff93d5fe0d806f1c3e747591df745037",
+      "context": [
+        {
+          "parse": "JSON",
+          "keyDigests": [
+            "359b41e35f385f612ea1fefd537d096415f80e4c14316cd689a5e8183ecd38db",
+            "c5dd13a6a2685e929d1ad7cdef812de538f42cdffb18d01c39cb58232b384fe0"
+          ],
+          "valueDigest": "70ad3ceff7adff1d942a1d38d9b344823f2cae754d8297412386e2f74f9e1b90"
+        }
+      ]
+    }
+  }
+]

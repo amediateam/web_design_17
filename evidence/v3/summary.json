@@ -1,0 +1,26 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "initialTargets": 129,
+  "attempted": 151,
+  "initialAttempted": 129,
+  "remaining": 0,
+  "discoveredTransitive": 22,
+  "httpStatus": {
+    "200": 151
+  },
+  "parsedJS": 151,
+  "parseErrors": 0,
+  "htmlFallbacks": 0,
+  "newHashes": 151,
+  "edgeRecords": 777,
+  "uniquePairs": 776,
+  "stop": null,
+  "probeCount": 5,
+  "htmlSamples": 3,
+  "limitations": [
+    "Only AST-discovered same-origin JS/CSS targets; no new SourceMap probes.",
+    "Version properties are unattributed unless explicit package-version strings.",
+    "HTML drift normalization is prospective only, not proof of historical cause.",
+    "No original source bytes or context values exported."
+  ]
+}
