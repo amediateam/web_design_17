@@ -1,0 +1,1227 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "trials": [
+    {
+      "group": "link",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "index": 0,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1449,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "ERROR",
+          "ms": 2502,
+          "error": {
+            "name": "TimeoutError",
+            "digest": "232ec40e181405630e4a5397f4b00b6fa0f27c739d75ed649618fb02c8026e75",
+            "category": "NOT_VISIBLE",
+            "frames": []
+          }
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "trial",
+      "http": 200,
+      "linkCount": 3,
+      "visible": false,
+      "beforeGeometry": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "inline-flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "DIV",
+          "selfOrDescendant": false,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "inline-flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "DIV",
+          "selfOrDescendant": false,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": []
+      }
+    },
+    {
+      "group": "link",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "index": 1,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1110,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "ERROR",
+          "ms": 2502,
+          "error": {
+            "name": "TimeoutError",
+            "digest": "ff0f2a8e6551fbb2e70dfee5be1f6e2bba308072d3b892d9b6caf530042a0c59",
+            "category": "TIMEOUT",
+            "frames": []
+          }
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "trial",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 32,
+          "y": -170,
+          "w": 704,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 32,
+          "y": -170,
+          "w": 704,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": []
+      }
+    },
+    {
+      "group": "link",
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "index": 2,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1078,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 108
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 57
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 4
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 0
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 239.21875,
+          "y": 22435.890625,
+          "w": 122.921875,
+          "h": 20
+        },
+        "inHeader": false,
+        "inFooter": true,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 239.21875,
+          "y": 567.890625,
+          "w": 122.921875,
+          "h": 20
+        },
+        "inHeader": false,
+        "inFooter": true,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": false,
+          "inFooter": true,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 1287,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    },
+    {
+      "group": "link",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "index": 0,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1072,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "ERROR",
+          "ms": 2501,
+          "error": {
+            "name": "TimeoutError",
+            "digest": "232ec40e181405630e4a5397f4b00b6fa0f27c739d75ed649618fb02c8026e75",
+            "category": "NOT_VISIBLE",
+            "frames": []
+          }
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "trial",
+      "http": 200,
+      "linkCount": 3,
+      "visible": false,
+      "beforeGeometry": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "inline-flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "DIV",
+          "selfOrDescendant": false,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "inline-flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "DIV",
+          "selfOrDescendant": false,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": []
+      }
+    },
+    {
+      "group": "link",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "index": 1,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1127,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "ERROR",
+          "ms": 2502,
+          "error": {
+            "name": "TimeoutError",
+            "digest": "ff0f2a8e6551fbb2e70dfee5be1f6e2bba308072d3b892d9b6caf530042a0c59",
+            "category": "TIMEOUT",
+            "frames": []
+          }
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "trial",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 24,
+          "y": -186,
+          "w": 342,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 24,
+          "y": -186,
+          "w": 342,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": []
+      }
+    },
+    {
+      "group": "link",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "index": 2,
+      "instrument": false,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1090,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 148
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 62
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 2
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 0
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 24,
+          "y": 14026.125,
+          "w": 342,
+          "h": 44
+        },
+        "inHeader": false,
+        "inFooter": true,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": false,
+        "centerHit": null
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 24,
+          "y": 400.125,
+          "w": 342,
+          "h": 44
+        },
+        "inHeader": false,
+        "inFooter": true,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": false,
+          "inFooter": true,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 2124,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    },
+    {
+      "group": "exception-instrumented",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "index": 0,
+      "instrument": true,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1037,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 53
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 65
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 4
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 0
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 333.5,
+          "y": 16,
+          "w": 68,
+          "h": 36
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 333.5,
+          "y": 16,
+          "w": 68,
+          "h": 36
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 0,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    },
+    {
+      "group": "exception-instrumented",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "index": 0,
+      "instrument": true,
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1046,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 62
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 75
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 2
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 0
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "linkCount": 3,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 333.5,
+          "y": 16,
+          "w": 68,
+          "h": 36
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 333.5,
+          "y": 16,
+          "w": 68,
+          "h": 36
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 0,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    }
+  ],
+  "menus": [
+    {
+      "viewport": {
+        "width": 768,
+        "height": 1024
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1017,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "menuOpen": {
+          "status": "PASS",
+          "ms": 48
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 256
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 64
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 2
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 1
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "candidates": [
+        {
+          "menuLabel": false,
+          "expanded": null,
+          "controls": false,
+          "hasPopup": null,
+          "svg": true,
+          "visible": false
+        },
+        {
+          "menuLabel": true,
+          "expanded": "false",
+          "controls": true,
+          "hasPopup": null,
+          "svg": true,
+          "visible": true
+        },
+        {
+          "menuLabel": false,
+          "expanded": null,
+          "controls": false,
+          "hasPopup": null,
+          "svg": true,
+          "visible": true
+        }
+      ],
+      "menuIndex": 1,
+      "before": {
+        "expanded": "false",
+        "controls": true
+      },
+      "beforeLinks": 3,
+      "after": {
+        "expanded": "true",
+        "controls": true
+      },
+      "afterLinks": 3,
+      "visibleLinks": [
+        1,
+        2
+      ],
+      "menuLinkIndex": 1,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 32,
+          "y": 131.25599670410156,
+          "w": 704,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 32,
+          "y": 132,
+          "w": 704,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 0,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "result": "OBSERVED",
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "path",
+            "pricing": false,
+            "trusted": true
+          },
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    },
+    {
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "ms": 1102,
+          "value": {
+            "path": "/en/",
+            "nav": 1,
+            "scrollY": 0,
+            "h1Count": 1
+          }
+        },
+        "menuOpen": {
+          "status": "PASS",
+          "ms": 65
+        },
+        "trial": {
+          "status": "PASS",
+          "ms": 129
+        },
+        "click": {
+          "status": "PASS",
+          "ms": 73
+        },
+        "url": {
+          "status": "PASS",
+          "ms": 1
+        },
+        "back": {
+          "status": "PASS",
+          "ms": 2
+        },
+        "backUrl": {
+          "status": "PASS",
+          "ms": 1
+        }
+      },
+      "errors": [],
+      "network": {
+        "documents": 1,
+        "blocked": 2
+      },
+      "phase": "backUrl",
+      "http": 200,
+      "candidates": [
+        {
+          "menuLabel": false,
+          "expanded": null,
+          "controls": false,
+          "hasPopup": null,
+          "svg": true,
+          "visible": false
+        },
+        {
+          "menuLabel": true,
+          "expanded": "false",
+          "controls": true,
+          "hasPopup": null,
+          "svg": true,
+          "visible": true
+        },
+        {
+          "menuLabel": false,
+          "expanded": null,
+          "controls": false,
+          "hasPopup": null,
+          "svg": true,
+          "visible": true
+        }
+      ],
+      "menuIndex": 1,
+      "before": {
+        "expanded": "false",
+        "controls": true
+      },
+      "beforeLinks": 3,
+      "after": {
+        "expanded": "true",
+        "controls": true
+      },
+      "afterLinks": 3,
+      "visibleLinks": [
+        1,
+        2
+      ],
+      "menuLinkIndex": 1,
+      "visible": true,
+      "beforeGeometry": {
+        "rect": {
+          "x": 24,
+          "y": 131.53057861328125,
+          "w": 342,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "afterTrialGeometry": {
+        "rect": {
+          "x": 24,
+          "y": 132,
+          "w": 342,
+          "h": 48
+        },
+        "inHeader": true,
+        "inFooter": false,
+        "inNav": true,
+        "display": "flex",
+        "visibility": "visible",
+        "pointerEvents": "auto",
+        "opacity": "1",
+        "inViewport": true,
+        "centerHit": {
+          "tag": "A",
+          "selfOrDescendant": true,
+          "inHeader": true,
+          "inFooter": false,
+          "pointerEvents": "auto"
+        }
+      },
+      "immediate": {
+        "path": "/en/pricing/",
+        "nav": 1,
+        "scrollY": 0,
+        "h1Count": 1
+      },
+      "forward": {
+        "path": "/en/pricing/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "returned": {
+        "path": "/en/",
+        "sameDocument": true,
+        "nav": 1,
+        "h1Count": 1
+      },
+      "result": "OBSERVED",
+      "instrumentation": {
+        "throws": [],
+        "clicks": [
+          {
+            "tag": "path",
+            "pricing": false,
+            "trusted": true
+          },
+          {
+            "tag": "A",
+            "pricing": true,
+            "trusted": true
+          }
+        ]
+      }
+    }
+  ],
+  "chunkProbe": {
+    "path": "/assets/chunks/chunk-CoDiWo7h.js",
+    "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+    "baselineMatch": true,
+    "bytes": 12461,
+    "frames": [
+      {
+        "line": 1,
+        "column": 6152,
+        "callAncestors": [
+          {
+            "start": 3353,
+            "end": 12078,
+            "callee": null,
+            "calleeDigest": null,
+            "argumentCount": 2
+          },
+          {
+            "start": 6149,
+            "end": 6192,
+            "callee": "getImageData",
+            "calleeDigest": "8b00878af84909c6229784392fc3fc60bc96d3c8cbfbeaf760a1dc04625d08c3",
+            "argumentCount": 4
+          }
+        ]
+      },
+      {
+        "line": 1,
+        "column": 11238,
+        "callAncestors": [
+          {
+            "start": 3353,
+            "end": 12078,
+            "callee": null,
+            "calleeDigest": null,
+            "argumentCount": 2
+          },
+          {
+            "start": 11237,
+            "end": 11240,
+            "callee": null,
+            "calleeDigest": "f67ab10ad4e4c53121b6a5fe4da9c10ddee905b978d3788d2723d7bfacbe28a9",
+            "argumentCount": 0
+          }
+        ]
+      }
+    ]
+  },
+  "stop": null,
+  "limitations": [
+    "Fresh context per link, no force click; trial may scroll element into view.",
+    "Only explicitly labeled menu controls exercised.",
+    "Canvas wrappers observe and rethrow exceptions unchanged; instrumentation may affect timing.",
+    "AST stack match only if original chunk SHA-256 matches.",
+    "No raw source, error message or private data retained."
+  ]
+}
