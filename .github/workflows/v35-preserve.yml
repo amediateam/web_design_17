@@ -1,0 +1,46 @@
+name: V3.5 preserve exact callback ownership evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v35-preserve.yml'
+permissions:
+  actions: read
+  contents: write
+jobs:
+  preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: v35-ownership-metadata
+          run-id: '49786581377'
+          github-token: ${{ github.token }}
+          path: evidence/v35
+      - name: Verify and track exact ownership report
+        run: |
+          set -euo pipefail
+          (cd evidence/v35 && sha256sum -c ../v35-ownership.sha256)
+          for pair in 'v2 v2-artifact' 'v3 v3-static' 'v31 v31-browser' 'v32 v32-isolation' 'v33 v33-canvas' 'v34 v34-lab'; do
+            read -r folder manifest <<< "$pair"
+            (cd "evidence/$folder" && sha256sum -c "../$manifest.sha256")
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('evidence/acceptance-v3.json')
+          a=json.loads(p.read_text())
+          a['browser']['v35']['metadataTracking']='TRACKED_EXACT_1_OF_1'
+          p.write_text(json.dumps(a,indent=2)+'\n')
+          PY
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- evidence/v35/ownership.json evidence/acceptance-v3.json
+          git commit -m 'V3.5: preserve exact original callback correlation report'
+          git push origin HEAD:refs/heads/recovery/production-audit

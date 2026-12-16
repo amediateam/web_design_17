@@ -411,6 +411,135 @@
       "candidateIntegration": "NONE",
       "deployment": "NONE",
       "metadataTracking": "TRACKED_EXACT_2_OF_2"
+    },
+    "v35": {
+      "status": "DIMENSION_CAUSAL_CHAIN_CONFIRMED_ASYNC_OWNER_HOLD",
+      "analysisCommit": "2bb44a97a795f30066638661abc979b43905be8b",
+      "run": 49786581377,
+      "job": 153383090565,
+      "artifact": {
+        "id": 16992639525,
+        "zipSha256": "0c7199beb4faa9c3c53f7465fbb660861f0a97bb3355995a04d94c78703d38a8",
+        "jsonSha256": "06c9a3314167c87de95ec529f948363cf40a1391a81594bba097242cf8314fd2",
+        "jsonBytes": 985336,
+        "crc": "PASS"
+      },
+      "contexts": {
+        "attempted": 10,
+        "http200": 10,
+        "completedReturnStage": 10,
+        "matchedChunks": 10,
+        "control": 5,
+        "instrumented": 5,
+        "accessStop": null
+      },
+      "exception": {
+        "historicalDigestMatches": 10,
+        "controls": 5,
+        "instrumented": 5,
+        "capturedThrows": 5,
+        "allArgs": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "route": "/en/pricing/",
+        "activeObservedRaf": null
+      },
+      "mutation": {
+        "sameCanvasChains": 5,
+        "initialBitmap": [
+          300,
+          150
+        ],
+        "afterWidth": [
+          0,
+          150
+        ],
+        "afterHeight": [
+          0,
+          0
+        ],
+        "widthStackColumn": 4837,
+        "heightStackColumn": 4860,
+        "readbackColumn": 6152,
+        "sharedCallerColumn": 11238,
+        "routeToThrowMs": [
+          15.4,
+          15.8,
+          18.3,
+          18.9,
+          29.1
+        ],
+        "widthToThrowMs": [
+          0.4,
+          0.3,
+          0.3,
+          0.3,
+          0.2
+        ],
+        "heightToThrowMs": [
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.2
+        ],
+        "identity": "WITHIN_CONTEXT_WEAKMAP_SAME_OBJECT",
+        "status": "CONFIRMED_DIMENSION_WRITES_AND_ZERO_WIDTH_READBACK"
+      },
+      "observations": {
+        "events": 1943,
+        "dropped": 0,
+        "readbacks": 17,
+        "throws": 5,
+        "dimensionWrites": 98,
+        "raf": {
+          "scheduled": 508,
+          "fired": 496,
+          "cancelCalls": 142,
+          "crossRouteFires": 5,
+          "crossRouteJobIds": [
+            46,
+            45,
+            142,
+            62,
+            50
+          ],
+          "observedFunctionIds": [
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "activeAtThrow": 0
+        },
+        "completeRafChains": 0
+      },
+      "ast": {
+        "matchedSha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+        "diagnostics": 0,
+        "readback": {
+          "start": 6149,
+          "end": 6192,
+          "arity": 4
+        },
+        "caller": {
+          "start": 11237,
+          "end": 11240,
+          "arity": 0
+        },
+        "setterCoordinates": "RUNTIME_STACK_ONLY_NOT_SEPARATELY_AST_MAPPED"
+      },
+      "directRafAttribution": "NOT_OBSERVED_0_OF_5",
+      "indirectAsyncCausation": "HOLD",
+      "originalGeneration": "HOLD_OBSERVER_ROUTE_EPOCH_ONLY",
+      "reactCleanup": "HOLD",
+      "candidateIntegration": "NONE",
+      "deployment": "NONE",
+      "metadataTracking": "PENDING_EXACT_TRANSFER"
     }
   },
   "components": "HOLD",
