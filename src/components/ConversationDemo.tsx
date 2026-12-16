@@ -1,0 +1,4 @@
+// TODO: inferred from build — local simulation only; no messaging integration.
+import {useState} from 'react';
+import {normalizeMessage,demoHandle} from '../utils/demo';
+export function ConversationDemo(){const [draft,setDraft]=useState('');const [messages,setMessages]=useState<string[]>([]);return <div className="demo"><strong>{demoHandle} · fictional</strong><div aria-live="polite">{messages.map((m,i)=><p className="bubble" key={i}>{m}</p>)}</div><form onSubmit={e=>{e.preventDefault();const message=normalizeMessage(draft);if(message){setMessages(old=>[...old,message]);setDraft('')}}}><label>Local message <input value={draft} maxLength={240} onChange={e=>setDraft(e.target.value)}/></label><button disabled={!draft.trim()}>Send locally</button></form></div>}

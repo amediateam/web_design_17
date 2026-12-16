@@ -1,0 +1,27 @@
+{
+  "status": "PARTIAL_HOLD",
+  "source": "https://patensify.com/en/",
+  "rawHtml": "NOT_ACQUIRED",
+  "localCurl": "DNS_ERROR_6",
+  "sourceMaps": {
+    "status": "HOLD",
+    "verified": 0
+  },
+  "originalBundles": {
+    "status": "HOLD",
+    "verified": 0
+  },
+  "originalModules": {
+    "status": "HOLD",
+    "verified": 0
+  },
+  "originalFramework": "UNKNOWN",
+  "candidateFramework": "React + Vite + TypeScript",
+  "webObservedChapters": 9,
+  "webObservedRoutes": 10,
+  "prototype": "INFERRED_INDEPENDENT",
+  "build": "NOT_RUN",
+  "browserParity": "NOT_RUN",
+  "apiParity": "HOLD",
+  "deployment": "NONE"
+}

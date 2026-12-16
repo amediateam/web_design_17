@@ -1,5 +1,3 @@
-# Web Design 17 — Recovery workspace
+# Web Design 17 — Recovery laboratory
 
-Production reference: https://patensify.com/en/
-
-This repository is a recovery laboratory, not the original source or an official service. See the recovery/production-audit branch for the evidence register and independently authored prototype. No deployment or real account authentication is configured.
+Independent React/Vite candidate, not recovered original source. See RECOVERY_V1.md and evidence/acceptance-v1.json. Run `npm install`, `npm test`, `npm run build`, `npm run dev`. No deployment, no real accounts. Source audit remains HOLD.

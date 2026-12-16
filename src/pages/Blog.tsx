@@ -1,0 +1,2 @@
+import {Link} from 'react-router-dom';
+export default function Blog(){return <section><h1>Article reference index</h1><p>Full article corpus has not been recovered.</p><Link to="/en/blog/who-engages-with-your-stories/">Story engagement reference</Link><p><a href="https://patensify.com/en/blog/">Original blog</a></p></section>}

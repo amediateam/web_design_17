@@ -1,0 +1,2 @@
+import {demoAudience} from '../utils/demo';
+export function AudienceChart(){return <div className="demo"><p>Illustrative percentages — followers / active</p>{demoAudience.map(row=><div key={row.label} className="chart-row"><strong>{row.label}</strong><meter min={0} max={100} value={row.followers} aria-label={row.label+' followers'}/><span>{row.followers}%</span><meter min={0} max={100} value={row.engaged} aria-label={row.label+' active'}/><span>{row.engaged}%</span></div>)}</div>}

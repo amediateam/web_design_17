@@ -1,0 +1,2 @@
+const questions=[['Is this the real service?','No. This is an independent reconstruction laboratory.'],['Does the preview access Instagram?','No. It uses synthetic examples and no external account APIs.'],['Is the original source recovered?','Not yet. See the evidence register for limitations.']];
+export function Faq(){return <section id="faq"><h2>Frequently asked questions</h2>{questions.map(([q,a])=><details key={q}><summary>{q}</summary><p>{a}</p></details>)}</section>}

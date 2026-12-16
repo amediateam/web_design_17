@@ -1,0 +1,4 @@
+import {useLocation} from 'react-router-dom';
+import {referenceOrigin,englishRoutes} from '../config/routes';
+import Missing from './Missing';
+export default function Reference(){const {pathname}=useLocation();const path=pathname.endsWith('/')?pathname:pathname+'/';const allowed=englishRoutes.some(route=>route===path)||path==='/en/blog/who-engages-with-your-stories/';if(!allowed)return <Missing/>;return <section><h1>Reference content pending recovery</h1><p>This page is intentionally not a substitute for original legal or editorial information.</p><a href={referenceOrigin+path}>Open original reference</a></section>}

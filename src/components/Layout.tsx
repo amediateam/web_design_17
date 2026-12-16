@@ -1,0 +1,6 @@
+import {Link,Outlet,useLocation} from 'react-router-dom';
+import {useTheme} from '../hooks/useTheme';
+import {locales} from '../config/routes';
+export function Layout(){const {theme,setTheme}=useTheme();const {pathname}=useLocation();return <>
+<a className="skip" href="#main">Skip to content</a><header><Link to="/en/" className="brand">Attention Lab</Link><nav aria-label="Main"><a href="/en/#connection">How it works</a><Link to="/en/pricing/">Pricing</Link><a href="/en/#faq">FAQ</a><Link to="/en/blog/">Blog</Link></nav><nav aria-label="Language">{locales.map(l=><Link key={l} to={'/'+l+'/'} aria-current={pathname.startsWith('/'+l+'/')?'page':undefined}>{l.toUpperCase()}</Link>)}</nav><label>Theme <select value={theme} onChange={e=>setTheme(e.target.value as typeof theme)}><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></label></header>
+<aside className="notice">Independent recovery prototype · illustrative data · no account connection</aside><main id="main"><Outlet/></main><footer><Link to="/en/instagram-vs-patensify/">Comparison</Link><Link to="/en/privacy/">Privacy reference</Link><Link to="/en/terms/">Terms reference</Link><Link to="/en/data-deletion/">Data deletion reference</Link></footer></>}
