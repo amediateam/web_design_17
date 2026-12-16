@@ -540,6 +540,242 @@
       "candidateIntegration": "NONE",
       "deployment": "NONE",
       "metadataTracking": "TRACKED_EXACT_1_OF_1"
+    },
+    "v36": {
+      "status": "RESIZE_OBSERVER_IMMEDIATE_OWNER_AND_DISCONNECT_ORDER_CONFIRMED_REACT_CLEANUP_HOLD",
+      "analysisCommit": "149387b5182830e22582742adfa9e6e8b119bc07",
+      "run": 49787486091,
+      "job": 153386188752,
+      "artifact": {
+        "id": 16993768663,
+        "zipSha256": "65b0153ce85914e0f9a97efb87ad400cd54f77d9265e8f9e580fc3a1e3a138fe",
+        "jsonSha256": "9fdb970be462cb273853ac4c11196fda370964cfce6257df9e9230331c34322d",
+        "jsonBytes": 1651705,
+        "crc": "PASS"
+      },
+      "contexts": {
+        "attempted": 8,
+        "http200": 8,
+        "completedReturnStage": 8,
+        "matchedChunks": 8,
+        "controls": 4,
+        "instrumented": 4,
+        "accessStop": null
+      },
+      "exception": {
+        "historicalMatches": 8,
+        "controls": 4,
+        "instrumented": 4,
+        "throws": 4,
+        "completeChains": 4,
+        "taskType": "resize-observer",
+        "args": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "route": "/en/pricing/"
+      },
+      "observations": {
+        "events": 2464,
+        "dropped": 0,
+        "readbacks": 14,
+        "dimensionWrites": 80,
+        "taskCounts": {
+          "raf": {
+            "schedule": 300,
+            "fire": 289,
+            "cancelCalls": 114
+          },
+          "timeout": {
+            "schedule": 74,
+            "fire": 26,
+            "cancelCalls": 86
+          },
+          "interval": {
+            "schedule": 56,
+            "fire": 62,
+            "cancelCalls": 52
+          },
+          "microtask": {
+            "schedule": 228,
+            "fire": 228
+          },
+          "resizeObserver": {
+            "registration": 16,
+            "observe": 16,
+            "fire": 18,
+            "disconnect": 8
+          },
+          "resizeListener": {
+            "registration": 16,
+            "fire": 4,
+            "remove": 8
+          }
+        }
+      },
+      "attribution": {
+        "source": "evidence/v36/async.json",
+        "sourceSha256": "9fdb970be462cb273853ac4c11196fda370964cfce6257df9e9230331c34322d",
+        "scope": "original observed public runtime; per-document identities",
+        "trials": [
+          {
+            "trial": 1,
+            "boundary": 1323.5,
+            "removal": 1338.6,
+            "fire": 1348.4,
+            "width": 1349.8,
+            "height": 1349.8,
+            "exception": 1350.2,
+            "disconnect": 1354.3,
+            "seq": [
+              293,
+              307,
+              314,
+              317,
+              318,
+              320,
+              338
+            ],
+            "target": 1,
+            "readbackCanvas": 6
+          },
+          {
+            "trial": 3,
+            "boundary": 1316.1,
+            "removal": 1333.7,
+            "fire": 1348.4,
+            "width": 1350,
+            "height": 1350.1,
+            "exception": 1350.3,
+            "disconnect": 1353.8,
+            "seq": [
+              289,
+              303,
+              309,
+              312,
+              313,
+              315,
+              333
+            ],
+            "target": 1,
+            "readbackCanvas": 6
+          },
+          {
+            "trial": 5,
+            "boundary": 1476.3,
+            "removal": 1493,
+            "fire": 1504.2,
+            "width": 1505.2,
+            "height": 1505.3,
+            "exception": 1505.9,
+            "disconnect": 1510.5,
+            "seq": [
+              312,
+              326,
+              333,
+              336,
+              337,
+              339,
+              357
+            ],
+            "target": 1,
+            "readbackCanvas": 7
+          },
+          {
+            "trial": 7,
+            "boundary": 1537.8,
+            "removal": 1555.2,
+            "fire": 1564.9,
+            "width": 1565.9,
+            "height": 1565.9,
+            "exception": 1566.4,
+            "disconnect": 1570.4,
+            "seq": [
+              314,
+              328,
+              335,
+              338,
+              339,
+              341,
+              359
+            ],
+            "target": 1,
+            "readbackCanvas": 7
+          }
+        ],
+        "units": "performance.now milliseconds; removal timestamp is MutationObserver delivery",
+        "task": {
+          "type": "resize-observer",
+          "jobIdPerContext": 13,
+          "fnIdPerContext": 13,
+          "observerIdPerContext": 3,
+          "parent": null,
+          "registrationRoute": "/en/",
+          "executionRoute": "/en/pricing/",
+          "registrationEpoch": 0,
+          "executionEpoch": 1
+        },
+        "counts": {
+          "completeChains": 4,
+          "observedTargetRemovedBeforeFire": 4,
+          "disconnectAfterThrow": 4,
+          "distinctReadbackCanvas": 4
+        },
+        "ast": {
+          "chunkSha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "diagnostics": 0,
+          "widthAssignment": [
+            4829,
+            4850
+          ],
+          "heightAssignment": [
+            4851,
+            4873
+          ],
+          "readback": [
+            6149,
+            6192
+          ],
+          "sharedArrow": [
+            4081,
+            6556
+          ],
+          "observerConstructor": [
+            11209,
+            11247
+          ],
+          "observerCallback": [
+            11228,
+            11246
+          ],
+          "caller": [
+            11237,
+            11240
+          ],
+          "observe": [
+            11248,
+            11261
+          ],
+          "disconnect": [
+            11707,
+            11722
+          ]
+        },
+        "limitations": [
+          "Observer registration parent null within wrapped APIs, not proof no upstream parent.",
+          "Task identity is observer registration identity, repeated deliveries disambiguated by nearest fire sequence.",
+          "React effect phase and reason for delayed disconnect not established.",
+          "MutationObserver delivery is not exact DOM removal time.",
+          "Instrumentation can perturb timing; control failures match original."
+        ]
+      },
+      "originalReactCleanup": "HOLD_EXACT_PHASE_NOT_PROVEN",
+      "originalGeneration": "HOLD_OBSERVER_EPOCH_ONLY",
+      "candidateIntegration": "NONE",
+      "deployment": "NONE",
+      "metadataTracking": "PENDING_EXACT_TRANSFER"
     }
   },
   "components": "HOLD",
