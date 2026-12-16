@@ -1,0 +1,32 @@
+name: V3.2 responsive navigation and exception isolation
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v32-isolation.yml'
+permissions:
+  contents: read
+jobs:
+  isolate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          (cd evidence/v31 && sha256sum -c ../v31-browser.sha256)
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          npm ci --no-audit --no-fund
+      - run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v32-isolation.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v32-isolation-metadata
+          path: evidence/v32/
+          if-no-files-found: error
