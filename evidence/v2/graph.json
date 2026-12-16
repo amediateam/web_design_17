@@ -1,0 +1,2198 @@
+{
+  "historicalHintCount": 116,
+  "eligibleHistoricalHints": 116,
+  "confirmed": 116,
+  "unconfirmed": [],
+  "newPairs": [
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_error.Ch1t5R37.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en.BJ_THZcX.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog.CtIIQFRE.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_how-to-identify-your-superfans.0aixLD5S.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.C-QbIGIW.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_likes-are-not-engagement.tPuBVgCk.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.Ck0th79p.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_blog_who-viewed-my-profile.DV_zzW-a.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_connect.CAfiWCBW.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_open-link.C-sbi3pt.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_en_terms.07Fw_kuY.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es.Djm5Mx_N.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_abrir-enlace.CQeczhgN.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog.DR35R2dB.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_como-identificar-tus-superfans.CQ5FPfjJ.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas._Hg5nbLQ.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_los-likes-no-son-engagement.Cp6OcHCI.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BC33JW34.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.C987ix6F.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B7uCK04F.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_conectar.BHaBvhqG.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_eliminacion-de-datos.C_AIcc1p.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_instagram-vs-patensify.C0czWCc4.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_planes.9vDE6-zC.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_privacidad.C-nKQOzK.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_es_terminos.DHyTyb8w.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt.BDaG-tBQ.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_abrir-link.CQ_eUypR.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog.C9opWWMT.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_como-identificar-superfas.BjZhu9yz.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.BUxEYGcC.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.Dwn8kD-r.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.C3L9Z3HC.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.CQnQEYpi.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.B5jG3gRG.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_conectar.Bddo6EyN.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_exclusao-de-dados.es_KBiU4.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_instagram-vs-patensify.hemPqr9Q.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_planos.9gXlWokm.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_privacidade.CgIWhTVd.js",
+    "/assets/entries/entry-client-routing.BDF5NE9J.js -> /assets/entries/src_pages_pt_termos._Dkea5Kr.js",
+    "/assets/chunks/chunk-IZKR54zF.js -> /assets/chunks/chunk-BqP2QjTV.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_error.DgYS6xJb.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en.j3V5oQ3N.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog.0PlzJLRI.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_how-to-identify-your-superfans.DsGrbeYt.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.BtkwsNKi.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_likes-are-not-engagement.BWya_6dn.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.BPQth4kz.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_who-engages-with-your-stories.ByxmlIDw.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_blog_who-viewed-my-profile.CUkh5pRi.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_connect.CqapgPzy.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_data-deletion.B4cnU0XZ.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_instagram-vs-patensify.BxPRUu13.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_open-link.ClQGrUtE.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_pricing.DpD5Opx1.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_privacy.DYTA8kTI.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_en_terms.DmvesTJt.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es.BA5gD2P0.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_abrir-enlace.DEiyZJgZ.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog.C-mcTuqF.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_como-identificar-tus-superfans.B3xDDOSK.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.Bpswo6qB.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BG-SlPZg.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.B6OhWt1R.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.CYvXqSOH.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B_9JdRq0.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_conectar.BwRlaIx8.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_eliminacion-de-datos.CaZpzFaq.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_instagram-vs-patensify.K8frvDNl.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_planes.AShYhg-N.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_privacidad.BG_UZ_vW.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_es_terminos.DXnUwV2q.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt.BZggCwnI.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_abrir-link.kTnk6NZR.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog.F_wvTxI7.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_como-identificar-superfas.CCrbrNxX.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CeSlyxEu.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.DToX9fnV.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.CCeOtMUx.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.Hn54c6a4.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.Bl0MGvCA.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_conectar.DTMFUpfI.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_exclusao-de-dados.CQ7YIh40.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_instagram-vs-patensify.BfPmUWJd.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_planos.B_ZVWUUO.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_privacidade.wwPib42Y.js",
+    "/assets/entries/entry-client-routing.BtIN-vYo.js -> /assets/entries/src_pages_pt_termos.C1eTGlBu.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_error.Cu5PUdiQ.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en.DTlyl0-P.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog.Cdlj268H.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_how-to-identify-your-superfans.PCCSJd4C.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.D1wlXqt1.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_likes-are-not-engagement.Vj0qkx_8.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.DWw4BUKM.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_who-engages-with-your-stories.Om8tqYuc.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_blog_who-viewed-my-profile.OEgik9dx.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_connect.XRX1608t.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_data-deletion.CYckd_q4.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_instagram-vs-patensify.D7HL3bcM.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_open-link.BO24HS7l.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_pricing.CPhzyyd0.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_privacy.DD8sMpq_.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_en_terms.CpmJRUip.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es.C1yKarQk.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_abrir-enlace.TQQYiEPS.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog.Emp4XWvL.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_como-identificar-tus-superfans.BJFVMoDF.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.DLJsR1DJ.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BcUFYQcg.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BprMvJxL.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.0itwKQRj.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_blog_quien-vio-mi-perfil.hQOkOc-c.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_conectar.Bg1GZ6K2.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_eliminacion-de-datos.FbttMCxr.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_instagram-vs-patensify.D9vT94Av.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_planes.BL4ddA2n.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_privacidad.D2ebXtqf.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_es_terminos.BaBusBrw.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt.Bh-dkXMM.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_abrir-link.ijDCObl1.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog.mMGLgnQA.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_como-identificar-superfas.05hyJcEZ.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CcsGvpo8.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.8pwEkC3m.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.D_oU2LbF.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.B91bWPqE.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.DYTW_2gs.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_conectar.CEzz4CAQ.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_exclusao-de-dados.CQjsoisb.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_instagram-vs-patensify.Dx1aTWYR.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_planos.DA6Og4Kx.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_privacidade.XqoKcmbM.js",
+    "/assets/entries/entry-client-routing.D1jHtGTY.js -> /assets/entries/src_pages_pt_termos.Byt9fYj1.js"
+  ],
+  "edges": [
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3596,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-IZKR54zF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3644,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_error.Ch1t5R37.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 5398,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 6428,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 7480,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.0aixLD5S.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 8664,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.C-QbIGIW.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 9882,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.tPuBVgCk.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 11076,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.Ck0th79p.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 12300,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 13517,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.DV_zzW-a.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 14698,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_connect.CAfiWCBW.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 15795,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 16889,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 18030,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_open-link.C-sbi3pt.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 19131,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 20198,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 21276,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 22343,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es.Djm5Mx_N.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 23384,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_abrir-enlace.CQeczhgN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 24469,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog.DR35R2dB.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 25527,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.CQ5FPfjJ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 26711,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas._Hg5nbLQ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 27933,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.Cp6OcHCI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 29140,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BC33JW34.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 30363,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.C987ix6F.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 31591,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B7uCK04F.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 32767,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_conectar.BHaBvhqG.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 33866,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_eliminacion-de-datos.C_AIcc1p.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 34989,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_instagram-vs-patensify.C0czWCc4.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 36137,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_planes.9vDE6-zC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 37226,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_privacidad.C-nKQOzK.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 38315,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_terminos.DHyTyb8w.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 39397,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt.BDaG-tBQ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40441,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_abrir-link.CQ_eUypR.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 41518,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog.C9opWWMT.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 42574,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.BjZhu9yz.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 43738,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.BUxEYGcC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 44947,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.Dwn8kD-r.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 46156,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.C3L9Z3HC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47376,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.CQnQEYpi.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48595,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.B5jG3gRG.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 49769,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_conectar.Bddo6EyN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 50868,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_exclusao-de-dados.es_KBiU4.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 51979,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.hemPqr9Q.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 53124,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_planos.9gXlWokm.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 54213,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_privacidade.CgIWhTVd.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 55306,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_termos._Dkea5Kr.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 56381,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en.BJ_THZcX.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-WoHh6q_r.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DwnYu8HN.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-IZKR54zF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 54,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "dynamic-import",
+      "target": "/assets/chunks/chunk-BqP2QjTV.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 16941,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/chunks/chunk-IZKR54zF.js",
+      "kind": "dynamic-import",
+      "target": "/assets/chunks/chunk-BqP2QjTV.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 17561,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 103,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CoDiWo7h.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 143,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 234,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-WoHh6q_r.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 310,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DK4qnhnC.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CoDiWo7h.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 94,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BBd7kMgF.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 110,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-B4EmxHEf.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 68,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3596,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-IZKR54zF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3644,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_error.DgYS6xJb.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 5398,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en.j3V5oQ3N.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 6428,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog.0PlzJLRI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 7480,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.DsGrbeYt.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 8664,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.BtkwsNKi.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 9882,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.BWya_6dn.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 11076,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.BPQth4kz.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 12300,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.ByxmlIDw.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 13517,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.CUkh5pRi.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 14698,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_connect.CqapgPzy.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 15795,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_data-deletion.B4cnU0XZ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 16889,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_instagram-vs-patensify.BxPRUu13.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 18030,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_open-link.ClQGrUtE.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 19131,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_pricing.DpD5Opx1.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 20198,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_privacy.DYTA8kTI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 21276,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_terms.DmvesTJt.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 22343,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es.BA5gD2P0.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 23384,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_abrir-enlace.DEiyZJgZ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 24469,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog.C-mcTuqF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 25527,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.B3xDDOSK.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 26711,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.Bpswo6qB.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 27933,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BG-SlPZg.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 29140,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.B6OhWt1R.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 30363,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.CYvXqSOH.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 31591,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B_9JdRq0.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 32767,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_conectar.BwRlaIx8.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 33866,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_eliminacion-de-datos.CaZpzFaq.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 34989,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_instagram-vs-patensify.K8frvDNl.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 36137,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_planes.AShYhg-N.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 37226,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_privacidad.BG_UZ_vW.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 38315,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_terminos.DXnUwV2q.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 39397,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40441,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_abrir-link.kTnk6NZR.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 41518,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog.F_wvTxI7.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 42574,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.CCrbrNxX.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 43738,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CeSlyxEu.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 44947,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.DToX9fnV.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 46156,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.CCeOtMUx.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47376,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.Hn54c6a4.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48595,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.Bl0MGvCA.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 49769,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_conectar.DTMFUpfI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 50868,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_exclusao-de-dados.CQ7YIh40.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 51979,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.BfPmUWJd.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 53124,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_planos.B_ZVWUUO.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 54213,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_privacidade.wwPib42Y.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 55306,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_termos.C1eTGlBu.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 56381,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_pt.BZggCwnI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CuaQWdXE.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BqROzT7W.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-IZKR54zF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 54,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DatwIIX-.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 103,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-zpag63UI.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 143,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CWOSDezz.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 234,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CuaQWdXE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BEeILEJn.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 310,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DatwIIX-.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-zpag63UI.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DatwIIX-.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 94,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CWOSDezz.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DatwIIX-.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 110,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BEeILEJn.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BqROzT7W.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-BEeILEJn.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CWOSDezz.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 68,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3596,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-IZKR54zF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 3644,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_error.Cu5PUdiQ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 5398,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en.DTlyl0-P.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 6428,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog.Cdlj268H.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 7480,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.PCCSJd4C.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 8664,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.D1wlXqt1.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 9882,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.Vj0qkx_8.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 11076,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.DWw4BUKM.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 12300,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.Om8tqYuc.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 13517,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.OEgik9dx.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 14698,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_connect.XRX1608t.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 15795,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_data-deletion.CYckd_q4.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 16889,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_instagram-vs-patensify.D7HL3bcM.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 18030,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_open-link.BO24HS7l.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 19131,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_pricing.CPhzyyd0.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 20198,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_privacy.DD8sMpq_.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 21276,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_en_terms.CpmJRUip.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 22343,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 23384,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_abrir-enlace.TQQYiEPS.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 24469,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog.Emp4XWvL.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 25527,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.BJFVMoDF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 26711,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.DLJsR1DJ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 27933,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BcUFYQcg.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 29140,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BprMvJxL.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 30363,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.0itwKQRj.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 31591,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.hQOkOc-c.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 32767,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_conectar.Bg1GZ6K2.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 33866,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_eliminacion-de-datos.FbttMCxr.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 34989,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_instagram-vs-patensify.D9vT94Av.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 36137,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_planes.BL4ddA2n.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 37226,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_privacidad.D2ebXtqf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 38315,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_es_terminos.BaBusBrw.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 39397,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt.Bh-dkXMM.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40441,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_abrir-link.ijDCObl1.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 41518,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog.mMGLgnQA.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 42574,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.05hyJcEZ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 43738,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CcsGvpo8.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 44947,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.8pwEkC3m.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 46156,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.D_oU2LbF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47376,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.B91bWPqE.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48595,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.DYTW_2gs.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 49769,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_conectar.CEzz4CAQ.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 50868,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_exclusao-de-dados.CQjsoisb.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 51979,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.Dx1aTWYR.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 53124,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_planos.DA6Og4Kx.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 54213,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_privacidade.XqoKcmbM.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 55306,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+      "kind": "dynamic-import",
+      "target": "/assets/entries/src_pages_pt_termos.Byt9fYj1.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 56381,
+      "targetStatus": "OUTSIDE_INVENTORY"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_es.C1yKarQk.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 103,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CoDiWo7h.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 143,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Gjjoho9-.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 234,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Dc0a6xfT.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DvXabTXh.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 310,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Gjjoho9-.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 110,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DvXabTXh.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DvXabTXh.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Gjjoho9-.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 68,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-C5BvjGMG.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-D65cwwb2.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 87,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CpaGWKkk.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 158,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C5BvjGMG.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 213,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-D65cwwb2.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-CpaGWKkk.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 28,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DyFi9cGi.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 94,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 155,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DyFi9cGi.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-MfIoD94V.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 195,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-MfIoD94V.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 47,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-wm5vYaCW.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 87,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 127,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 181,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-wm5vYaCW.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DK4qnhnC.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-Vy7-RAsU.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-D65cwwb2.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 61,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 101,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-CpaGWKkk.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 175,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-C0Cqkpn1.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 229,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 48,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DzAbGKiH.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 114,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 176,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-XKyaHtl9.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 0,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-DwnYu8HN.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 40,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-wm5vYaCW.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 101,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-BBd7kMgF.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 141,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-B4EmxHEf.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 230,
+      "targetStatus": "KNOWN"
+    },
+    {
+      "from": "/assets/chunks/chunk-DzAbGKiH.js",
+      "kind": "static-import",
+      "target": "/assets/chunks/chunk-MfIoD94V.js",
+      "classification": "SAME_ORIGIN_ASSET",
+      "offset": 270,
+      "targetStatus": "KNOWN"
+    }
+  ],
+  "uniquePairs": 255
+}

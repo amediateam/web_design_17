@@ -1,0 +1,288 @@
+{
+  "status": "REVIEW_REQUIRED",
+  "coverage": {
+    "planned": 51,
+    "attempted": 51,
+    "matched": 41,
+    "matchedJS": 39,
+    "matchedCSS": 2,
+    "changed": [
+      "/en/",
+      "/pt/",
+      "/es/",
+      "/en/pricing/",
+      "/en/blog/",
+      "/en/privacy/",
+      "/en/terms/",
+      "/en/data-deletion/",
+      "/en/instagram-vs-patensify/",
+      "/en/blog/who-engages-with-your-stories/"
+    ],
+    "parseFailures": []
+  },
+  "stop": null,
+  "graph": {
+    "historicalHintCount": 116,
+    "eligibleHistoricalHints": 116,
+    "confirmed": 116,
+    "unconfirmed": 0,
+    "newPairs": 139,
+    "edgeRecords": 256,
+    "uniquePairs": 255
+  },
+  "contexts": {
+    "routes": 10,
+    "distinctRouters": 3
+  },
+  "framework": {
+    "vite": [
+      {
+        "path": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+        "marker": "identifier:__vite__mapDeps",
+        "count": 48
+      },
+      {
+        "path": "/assets/chunks/chunk-IZKR54zF.js",
+        "marker": "vite-preload-event",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+        "marker": "identifier:__vite__mapDeps",
+        "count": 48
+      },
+      {
+        "path": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+        "marker": "identifier:__vite__mapDeps",
+        "count": 48
+      }
+    ],
+    "vike": [
+      {
+        "path": "/assets/entries/src_pages_en.BJ_THZcX.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "identifier:pageContext",
+        "count": 2
+      },
+      {
+        "path": "/assets/chunks/chunk-IZKR54zF.js",
+        "marker": "identifier:pageContext",
+        "count": 40
+      },
+      {
+        "path": "/assets/chunks/chunk-IZKR54zF.js",
+        "marker": "page-context-id",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-IZKR54zF.js",
+        "marker": "framework-string:vike",
+        "count": 2
+      },
+      {
+        "path": "/assets/entries/src_pages_pt.BZggCwnI.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "identifier:pageContext",
+        "count": 2
+      },
+      {
+        "path": "/assets/entries/src_pages_es.C1yKarQk.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      },
+      {
+        "path": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+        "marker": "identifier:onRenderClient",
+        "count": 1
+      }
+    ],
+    "react": [
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "react-symbol:react.transitional.element",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "react-symbol:react.portal",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "react-symbol:react.fragment",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "react-symbol:react.element",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "framework-string:react-dom",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "identifier:hydrateRoot",
+        "count": 2
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "call:hydrateRoot",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-DwnYu8HN.js",
+        "marker": "framework-string:react",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "react-symbol:react.transitional.element",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "react-symbol:react.portal",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "react-symbol:react.fragment",
+        "count": 3
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "react-symbol:react.element",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "framework-string:react-dom",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "identifier:hydrateRoot",
+        "count": 2
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "call:hydrateRoot",
+        "count": 1
+      },
+      {
+        "path": "/assets/chunks/chunk-BqROzT7W.js",
+        "marker": "framework-string:react",
+        "count": 1
+      }
+    ],
+    "htmlContext": [
+      {
+        "path": "/en/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/pt/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/es/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/pricing/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/blog/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/privacy/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/terms/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/data-deletion/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/instagram-vs-patensify/",
+        "baselineMatch": false
+      },
+      {
+        "path": "/en/blog/who-engages-with-your-stories/",
+        "baselineMatch": false
+      }
+    ]
+  },
+  "css": [
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css",
+      "rules": 1403,
+      "decls": 2478,
+      "customProperties": 211,
+      "media": 19,
+      "fontFaces": 3,
+      "keyframes": 46
+    },
+    {
+      "path": "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "rules": 1333,
+      "decls": 2358,
+      "customProperties": 209,
+      "media": 19,
+      "fontFaces": 3,
+      "keyframes": 46
+    }
+  ],
+  "limitations": [
+    "No raw production code, CSS values, source strings, or original assets exported.",
+    "Matched hashes required for historical AST attribution; changed HTML is separate.",
+    "Export identifier digests are not original source-module identities. Component behavior and hydration execution require runtime testing.",
+    "CSS token names and values are hashed; type/count only, no design copying."
+  ]
+}

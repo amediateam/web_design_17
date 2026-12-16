@@ -102,5 +102,5 @@
   "browserParity": "NOT_RUN",
   "apiParity": "HOLD",
   "deployment": "NONE",
-  "metadataTracking": "PENDING_EXACT_TRANSFER"
+  "metadataTracking": "TRACKED_EXACT_4_OF_4"
 }

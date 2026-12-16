@@ -1,0 +1,186 @@
+[
+  {
+    "route": "/en/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en.BJ_THZcX.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-WoHh6q_r.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-CoDiWo7h.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/pt/",
+    "router": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+    "pageEntry": "/assets/entries/src_pages_pt.BZggCwnI.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.DIOow0Jm.css",
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-BqROzT7W.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-CuaQWdXE.js",
+      "/assets/chunks/chunk-DatwIIX-.js",
+      "/assets/chunks/chunk-zpag63UI.js",
+      "/assets/chunks/chunk-CWOSDezz.js",
+      "/assets/chunks/chunk-BEeILEJn.js"
+    ]
+  },
+  {
+    "route": "/es/",
+    "router": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+    "pageEntry": "/assets/entries/src_pages_es.C1yKarQk.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-Dc0a6xfT.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-CoDiWo7h.js",
+      "/assets/chunks/chunk-Gjjoho9-.js",
+      "/assets/chunks/chunk-DvXabTXh.js"
+    ]
+  },
+  {
+    "route": "/en/pricing/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-C5BvjGMG.js",
+      "/assets/chunks/chunk-D65cwwb2.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-CpaGWKkk.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/en/blog/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_blog.CtIIQFRE.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-DyFi9cGi.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-B4EmxHEf.js",
+      "/assets/chunks/chunk-MfIoD94V.js"
+    ]
+  },
+  {
+    "route": "/en/privacy/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-Vy7-RAsU.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-wm5vYaCW.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/en/terms/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_terms.07Fw_kuY.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-Vy7-RAsU.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-wm5vYaCW.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/en/data-deletion/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-Vy7-RAsU.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-wm5vYaCW.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/en/instagram-vs-patensify/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-C0Cqkpn1.js",
+      "/assets/chunks/chunk-D65cwwb2.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-CpaGWKkk.js",
+      "/assets/chunks/chunk-B4EmxHEf.js"
+    ]
+  },
+  {
+    "route": "/en/blog/who-engages-with-your-stories/",
+    "router": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+    "pageEntry": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js",
+    "css": [
+      "/assets/static/src_styles_globals-8da7f7cb.BGcRJUfr.css"
+    ],
+    "chunks": [
+      "/assets/chunks/chunk-XKyaHtl9.js",
+      "/assets/chunks/chunk-DwnYu8HN.js",
+      "/assets/chunks/chunk-IZKR54zF.js",
+      "/assets/chunks/chunk-DzAbGKiH.js",
+      "/assets/chunks/chunk-wm5vYaCW.js",
+      "/assets/chunks/chunk-DK4qnhnC.js",
+      "/assets/chunks/chunk-BBd7kMgF.js",
+      "/assets/chunks/chunk-B4EmxHEf.js",
+      "/assets/chunks/chunk-MfIoD94V.js"
+    ]
+  }
+]
