@@ -61,9 +61,25 @@
     "vite": "HOLD"
   },
   "browser": {
-    "status": "NOT_RUN",
-    "blocker": "Playwright 1.55.0 unsupported ubuntu26.04-x64",
-    "retry": "ubuntu-24.04"
+    "status": "PARTIAL_HOLD",
+    "run": 49780761485,
+    "job": 153363258695,
+    "artifact": 16989947663,
+    "zipSha256": "007be92f88bf0f055913deec1442ed61124de5e5c9c51ed9d6ebd7e609bd8b0e",
+    "jsonSha256": "334ee5f4dcb6a1da1793c9e3cf54de67c2034169108d7f2f0605c96c889370e3",
+    "http200": 3,
+    "reactContainerSettled": 3,
+    "pageContext": 3,
+    "scrollSamples": 12,
+    "pricingSameDocument": 1,
+    "pricingTimeouts": 2,
+    "faq": "HOLD_NO_NATIVE_DETAILS",
+    "pageErrors": [
+      1,
+      0,
+      0
+    ],
+    "retry": "TARGETED_PENDING"
   },
   "components": "HOLD",
   "deployment": "NONE",

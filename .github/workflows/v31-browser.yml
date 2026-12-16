@@ -1,0 +1,41 @@
+name: V3.1 targeted public browser acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v31-browser.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: v3-browser-metadata
+          run-id: '49780761485'
+          github-token: ${{ github.token }}
+          path: /tmp/v3-browser
+      - run: |
+          echo '334ee5f4dcb6a1da1793c9e3cf54de67c2034169108d7f2f0605c96c889370e3  /tmp/v3-browser/browser.json' | sha256sum -c -
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          mkdir -p evidence/v31
+          cp /tmp/v3-browser/browser.json evidence/v31/historical-browser.json
+          npm ci --no-audit --no-fund
+      - run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v31-browser.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v31-browser-evidence
+          path: evidence/v31/
+          if-no-files-found: error
