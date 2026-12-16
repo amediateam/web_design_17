@@ -1,0 +1,842 @@
+{
+  "status": "AST_FILENAME_INVENTORY_NOT_ROUTE_PROOF",
+  "baseline": "6ae3594a685b48f814399c7660ff01e3a7a2f955",
+  "records": 138,
+  "uniqueStems": 46,
+  "groups": {
+    "en": 15,
+    "pt": 15,
+    "es": 15,
+    "error": 1
+  },
+  "entries": [
+    {
+      "stem": "src_pages_en",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en.BJ_THZcX.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en.j3V5oQ3N.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en.DTlyl0-P.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog.CtIIQFRE.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog.0PlzJLRI.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog.Cdlj268H.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_how-to-identify-your-superfans",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.0aixLD5S.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.DsGrbeYt.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-identify-your-superfans.PCCSJd4C.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_how-to-know-who-interacts-most",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.C-QbIGIW.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.BtkwsNKi.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_how-to-know-who-interacts-most.D1wlXqt1.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_likes-are-not-engagement",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.tPuBVgCk.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.BWya_6dn.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_likes-are-not-engagement.Vj0qkx_8.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_who-comments-and-saves-your-posts",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.Ck0th79p.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.BPQth4kz.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_who-comments-and-saves-your-posts.DWw4BUKM.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_who-engages-with-your-stories",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.BW1l8Sod.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.ByxmlIDw.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_who-engages-with-your-stories.Om8tqYuc.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_blog_who-viewed-my-profile",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.DV_zzW-a.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.CUkh5pRi.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_blog_who-viewed-my-profile.OEgik9dx.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_connect",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_connect.CAfiWCBW.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_connect.CqapgPzy.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_connect.XRX1608t.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_data-deletion",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_data-deletion.CZPa1cGu.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_data-deletion.B4cnU0XZ.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_data-deletion.CYckd_q4.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_instagram-vs-patensify",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_instagram-vs-patensify.DRpnvqEe.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_instagram-vs-patensify.BxPRUu13.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_instagram-vs-patensify.D7HL3bcM.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_open-link",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_open-link.C-sbi3pt.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_open-link.ClQGrUtE.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_open-link.BO24HS7l.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_pricing",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_pricing.DtjN9zqd.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_pricing.DpD5Opx1.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_pricing.CPhzyyd0.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_privacy",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_privacy.CVdU5tVH.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_privacy.DYTA8kTI.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_privacy.DD8sMpq_.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_en_terms",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_en_terms.07Fw_kuY.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_en_terms.DmvesTJt.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_en_terms.CpmJRUip.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_error",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_error.Ch1t5R37.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_error.DgYS6xJb.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_error.Cu5PUdiQ.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es.Djm5Mx_N.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es.BA5gD2P0.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es.C1yKarQk.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_abrir-enlace",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_abrir-enlace.CQeczhgN.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_abrir-enlace.DEiyZJgZ.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_abrir-enlace.TQQYiEPS.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog.DR35R2dB.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog.C-mcTuqF.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog.Emp4XWvL.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_como-identificar-tus-superfans",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.CQ5FPfjJ.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.B3xDDOSK.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_como-identificar-tus-superfans.BJFVMoDF.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_como-saber-quien-interactua-mas",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas._Hg5nbLQ.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.Bpswo6qB.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_como-saber-quien-interactua-mas.DLJsR1DJ.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_los-likes-no-son-engagement",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.Cp6OcHCI.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BG-SlPZg.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_los-likes-no-son-engagement.BcUFYQcg.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_quien-comenta-y-guarda-tus-posts",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BC33JW34.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.B6OhWt1R.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-comenta-y-guarda-tus-posts.BprMvJxL.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_quien-interactua-con-tus-stories",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.C987ix6F.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.CYvXqSOH.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-interactua-con-tus-stories.0itwKQRj.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_blog_quien-vio-mi-perfil",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B7uCK04F.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.B_9JdRq0.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_blog_quien-vio-mi-perfil.hQOkOc-c.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_conectar",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_conectar.BHaBvhqG.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_conectar.BwRlaIx8.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_conectar.Bg1GZ6K2.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_eliminacion-de-datos",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_eliminacion-de-datos.C_AIcc1p.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_eliminacion-de-datos.CaZpzFaq.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_eliminacion-de-datos.FbttMCxr.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_instagram-vs-patensify",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_instagram-vs-patensify.C0czWCc4.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_instagram-vs-patensify.K8frvDNl.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_instagram-vs-patensify.D9vT94Av.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_planes",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_planes.9vDE6-zC.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_planes.AShYhg-N.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_planes.BL4ddA2n.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_privacidad",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_privacidad.C-nKQOzK.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_privacidad.BG_UZ_vW.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_privacidad.D2ebXtqf.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_es_terminos",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_es_terminos.DHyTyb8w.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_es_terminos.DXnUwV2q.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_es_terminos.BaBusBrw.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt.BDaG-tBQ.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt.BZggCwnI.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt.Bh-dkXMM.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_abrir-link",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_abrir-link.CQ_eUypR.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_abrir-link.kTnk6NZR.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_abrir-link.ijDCObl1.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog.C9opWWMT.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog.F_wvTxI7.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog.mMGLgnQA.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_como-identificar-superfas",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.BjZhu9yz.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.CCrbrNxX.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-identificar-superfas.05hyJcEZ.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_como-saber-quem-mais-interage",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.BUxEYGcC.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CeSlyxEu.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_como-saber-quem-mais-interage.CcsGvpo8.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_curtidas-nao-sao-engajamento",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.Dwn8kD-r.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.DToX9fnV.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_curtidas-nao-sao-engajamento.8pwEkC3m.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_quem-comenta-e-salva-seus-posts",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.C3L9Z3HC.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.CCeOtMUx.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-comenta-e-salva-seus-posts.D_oU2LbF.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_quem-interage-com-seus-stories",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.CQnQEYpi.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.Hn54c6a4.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-interage-com-seus-stories.B91bWPqE.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_blog_quem-viu-meu-perfil",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.B5jG3gRG.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.Bl0MGvCA.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_blog_quem-viu-meu-perfil.DYTW_2gs.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_conectar",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_conectar.Bddo6EyN.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_conectar.DTMFUpfI.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_conectar.CEzz4CAQ.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_exclusao-de-dados",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_exclusao-de-dados.es_KBiU4.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_exclusao-de-dados.CQ7YIh40.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_exclusao-de-dados.CQjsoisb.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_instagram-vs-patensify",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.hemPqr9Q.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.BfPmUWJd.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_instagram-vs-patensify.Dx1aTWYR.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_planos",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_planos.9gXlWokm.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_planos.B_ZVWUUO.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_planos.DA6Og4Kx.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_privacidade",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_privacidade.CgIWhTVd.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_privacidade.wwPib42Y.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_privacidade.XqoKcmbM.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    },
+    {
+      "stem": "src_pages_pt_termos",
+      "references": [
+        {
+          "from": "/assets/entries/entry-client-routing.BDF5NE9J.js",
+          "target": "/assets/entries/src_pages_pt_termos._Dkea5Kr.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.BtIN-vYo.js",
+          "target": "/assets/entries/src_pages_pt_termos.C1eTGlBu.js"
+        },
+        {
+          "from": "/assets/entries/entry-client-routing.D1jHtGTY.js",
+          "target": "/assets/entries/src_pages_pt_termos.Byt9fYj1.js"
+        }
+      ],
+      "publicUrl": "UNVERIFIED_FROM_FILENAME"
+    }
+  ]
+}
