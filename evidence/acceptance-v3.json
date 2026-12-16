@@ -776,6 +776,84 @@
       "candidateIntegration": "NONE",
       "deployment": "NONE",
       "metadataTracking": "TRACKED_EXACT_1_OF_1"
+    },
+    "v37": {
+      "status": "LOCAL_OBSERVER_CANDIDATE_PASS_PASSIVE_PHASE_STRONGLY_SUPPORTED",
+      "analysisCommit": "693340c5ec22823e1fe97228c7cddb213e6e59f8",
+      "run": 49798647152,
+      "job": 153424700355,
+      "artifact": {
+        "id": 16999596004,
+        "zipSha256": "4581b322c29acde497994d33daab9e28568fce80634e1714dda2a102c0d19d01",
+        "crc": "PASS",
+        "files": {
+          "lab.json": {
+            "bytes": 19103,
+            "sha256": "b036ee5d1ab58d15c53183374f584c5163a307f42bf6d75e11a7d4b39e80504f"
+          },
+          "phase.json": {
+            "bytes": 684362,
+            "sha256": "646d55044a4c63b21b3103d5babce814c116995fcefa4a9993119fe12d25a510"
+          }
+        }
+      },
+      "unit": [
+        10,
+        10
+      ],
+      "pairedBrowser": [
+        10,
+        10
+      ],
+      "protectedBuild": [
+        8,
+        8
+      ],
+      "nativeResizeExactPixels": 4096,
+      "candidateReadPixelsAcrossCases": 19456,
+      "baselineExpectedExceptions": 8,
+      "candidateExpectedExceptions": 0,
+      "unexpectedPageErrors": 0,
+      "externalBrowserRequests": 0,
+      "nativeDetachedDelivery": "OBSERVED_BOTH",
+      "reactFixtures": {
+        "layout": 2,
+        "passive": 2,
+        "manualAdversarial": true
+      },
+      "phase": {
+        "matchedChunks": 2,
+        "astFrames": 14,
+        "diagnostics": 0,
+        "historicalTrials": 4,
+        "registrationEffectMask": 9,
+        "cleanupEffectMask": 8,
+        "setupEffectLoop": [
+          112574,
+          112795
+        ],
+        "cleanupEffectLoop": [
+          112795,
+          113068
+        ],
+        "componentEffectCall": [
+          3353,
+          12078
+        ],
+        "returnedCleanup": [
+          11638,
+          12066
+        ],
+        "disconnect": [
+          11707,
+          11722
+        ],
+        "classification": "STRONG_STATIC_RUNTIME_CORRELATION_PASSIVE_EFFECT",
+        "limitation": "No direct hook binding resolution or new original commit instrumentation; exact React phase remains HOLD for definitive gate."
+      },
+      "originalIntegration": "NONE",
+      "deployment": "NONE",
+      "metadataTracking": "PENDING_EXACT_TRANSFER"
     }
   },
   "components": "HOLD",
