@@ -1,0 +1,783 @@
+{
+  "reactVersion": "19.1.1",
+  "rows": [
+    {
+      "name": "historical desktop valid off-DOM",
+      "status": "PASS",
+      "bitmap": [
+        1440,
+        900
+      ],
+      "args": [
+        0,
+        555,
+        1440,
+        298
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 1440,
+        "h": 298,
+        "sha256": "d75ee69359a12481d7cf80042d15d2ab8085e34ef6cb43937f422d8a2a9ed774"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 1440,
+        "h": 298,
+        "sha256": "d75ee69359a12481d7cf80042d15d2ab8085e34ef6cb43937f422d8a2a9ed774"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "historical resized valid off-DOM",
+      "status": "PASS",
+      "bitmap": [
+        1280,
+        720
+      ],
+      "args": [
+        0,
+        465,
+        1280,
+        192
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 1280,
+        "h": 192,
+        "sha256": "9f9790ca791b48cdfb1edc6c0b4ca280b3b7a7ca64baf6d2b7a8e59c84e27c81"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 1280,
+        "h": 192,
+        "sha256": "9f9790ca791b48cdfb1edc6c0b4ca280b3b7a7ca64baf6d2b7a8e59c84e27c81"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "connected positive readback",
+      "status": "PASS",
+      "bitmap": [
+        32,
+        24
+      ],
+      "args": [
+        1,
+        2,
+        12,
+        10
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 12,
+        "h": 10,
+        "sha256": "75769bb5bf0cdd485f329454a9920b6997dd679b7a5b6938e79e522bdf0af642"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 12,
+        "h": 10,
+        "sha256": "75769bb5bf0cdd485f329454a9920b6997dd679b7a5b6938e79e522bdf0af642"
+      },
+      "kind": "NORMAL",
+      "connected": true
+    },
+    {
+      "name": "one pixel",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        3,
+        4,
+        1,
+        1
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 1,
+        "h": 1,
+        "sha256": "521ca1f7ecffa179ff5ca54ea0d980ec612729287cdff1b9f662ad4eea4c00df"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 1,
+        "h": 1,
+        "sha256": "521ca1f7ecffa179ff5ca54ea0d980ec612729287cdff1b9f662ad4eea4c00df"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "negative width",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        8,
+        6,
+        -5,
+        4
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "8b8104cac2fc798e2b6f6965bf4018788641c3ba39a92f79272b464bde24a3fb"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "8b8104cac2fc798e2b6f6965bf4018788641c3ba39a92f79272b464bde24a3fb"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "negative height",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        8,
+        6,
+        5,
+        -4
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "9dfdd733bab989e9468bda9ff7a6f26b3afd7b76840a52085e1ec78cc71ecb10"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "9dfdd733bab989e9468bda9ff7a6f26b3afd7b76840a52085e1ec78cc71ecb10"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "negative both",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        8,
+        6,
+        -5,
+        -4
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "8ca0c508c9d824e6f7cab21aab57032a48d5ddfaeaec0f5a9da2baf6a42ddc10"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 5,
+        "h": 4,
+        "sha256": "8ca0c508c9d824e6f7cab21aab57032a48d5ddfaeaec0f5a9da2baf6a42ddc10"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "outside bitmap",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        -2,
+        -1,
+        20,
+        18
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 20,
+        "h": 18,
+        "sha256": "8a597760ca3a5a9ffe1804c5ffefddc790f8c4c0e7bf585e4774516fa4b24727"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 20,
+        "h": 18,
+        "sha256": "8a597760ca3a5a9ffe1804c5ffefddc790f8c4c0e7bf585e4774516fa4b24727"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "zero bitmap nonzero extent",
+      "status": "PASS",
+      "bitmap": [
+        0,
+        0
+      ],
+      "args": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 1,
+        "h": 1,
+        "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 1,
+        "h": 1,
+        "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "fractional coordinates",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        1.5,
+        2.5,
+        3.5,
+        4.5
+      ],
+      "baseline": {
+        "status": "READ",
+        "w": 3,
+        "h": 4,
+        "sha256": "5f9d4d66f6a02cbd5f04f90dad1fb45dfd3e878acd44643107be1a4d42eeee63"
+      },
+      "candidate": {
+        "status": "READ",
+        "w": 3,
+        "h": 4,
+        "sha256": "5f9d4d66f6a02cbd5f04f90dad1fb45dfd3e878acd44643107be1a4d42eeee63"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "fractional zero conversion stays native",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        0.5,
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "string zero stays native",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        "0",
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "kind": "NORMAL",
+      "connected": false
+    },
+    {
+      "name": "historical zero-width detached",
+      "status": "PASS",
+      "bitmap": [
+        0,
+        0
+      ],
+      "args": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": false
+    },
+    {
+      "name": "zero-width valid bitmap",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": false
+    },
+    {
+      "name": "zero-height valid bitmap",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": false
+    },
+    {
+      "name": "zero both",
+      "status": "PASS",
+      "bitmap": [
+        0,
+        0
+      ],
+      "args": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": false
+    },
+    {
+      "name": "negative zero",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": false
+    },
+    {
+      "name": "connected zero-width",
+      "status": "PASS",
+      "bitmap": [
+        16,
+        16
+      ],
+      "args": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "baseline": {
+        "status": "THROW",
+        "name": "IndexSizeError"
+      },
+      "candidate": {
+        "status": "SKIPPED_ZERO_EXTENT"
+      },
+      "kind": "FAULT",
+      "connected": true
+    },
+    {
+      "name": "manual scheduler normal",
+      "status": "PASS",
+      "kind": "SCHEDULER",
+      "baseline": {
+        "executed": 1,
+        "results": [
+          "READ"
+        ],
+        "cancelled": 0,
+        "pending": 0
+      },
+      "candidate": {
+        "executed": 1,
+        "results": [
+          "READ"
+        ],
+        "cancelled": 0,
+        "pending": 0
+      }
+    },
+    {
+      "name": "manual scheduler resize",
+      "status": "PASS",
+      "kind": "SCHEDULER",
+      "baseline": {
+        "executed": 2,
+        "results": [
+          "IndexSizeError",
+          "READ"
+        ],
+        "cancelled": 0,
+        "pending": 0
+      },
+      "candidate": {
+        "executed": 1,
+        "results": [
+          "READ"
+        ],
+        "cancelled": 1,
+        "pending": 0
+      }
+    },
+    {
+      "name": "manual scheduler unmount",
+      "status": "PASS",
+      "kind": "SCHEDULER",
+      "baseline": {
+        "executed": 1,
+        "results": [
+          "IndexSizeError"
+        ],
+        "cancelled": 0,
+        "pending": 0
+      },
+      "candidate": {
+        "executed": 0,
+        "results": [],
+        "cancelled": 1,
+        "pending": 0
+      }
+    },
+    {
+      "name": "actual React reused DOM resource resize/unmount",
+      "status": "PASS",
+      "kind": "REACT",
+      "offDOM": false,
+      "baseline": {
+        "records": [
+          {
+            "resource": 1,
+            "width": 12,
+            "result": "READ"
+          },
+          {
+            "resource": 2,
+            "width": 12,
+            "result": "READ"
+          },
+          {
+            "resource": 3,
+            "width": 0,
+            "result": "IndexSizeError"
+          }
+        ],
+        "lifecycle": [
+          {
+            "phase": "setup",
+            "resource": 1,
+            "width": 8,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 1,
+            "width": 0,
+            "connected": true
+          },
+          {
+            "phase": "setup",
+            "resource": 2,
+            "width": 12,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 2,
+            "width": 0,
+            "connected": true
+          },
+          {
+            "phase": "setup",
+            "resource": 3,
+            "width": 20,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 3,
+            "width": 0,
+            "connected": true
+          }
+        ],
+        "cancelled": 0,
+        "pending": 0
+      },
+      "candidate": {
+        "records": [
+          {
+            "resource": 2,
+            "width": 12,
+            "result": "READ"
+          }
+        ],
+        "lifecycle": [
+          {
+            "phase": "setup",
+            "resource": 1,
+            "width": 8,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 1,
+            "width": 0,
+            "connected": true
+          },
+          {
+            "phase": "setup",
+            "resource": 2,
+            "width": 12,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 2,
+            "width": 0,
+            "connected": true
+          },
+          {
+            "phase": "setup",
+            "resource": 3,
+            "width": 20,
+            "connected": true
+          },
+          {
+            "phase": "cleanup",
+            "resource": 3,
+            "width": 0,
+            "connected": true
+          }
+        ],
+        "cancelled": 2,
+        "pending": 0
+      }
+    },
+    {
+      "name": "actual React off-DOM resource resize/unmount",
+      "status": "PASS",
+      "kind": "REACT",
+      "offDOM": true,
+      "baseline": {
+        "records": [
+          {
+            "resource": 1,
+            "width": 0,
+            "result": "IndexSizeError"
+          },
+          {
+            "resource": 2,
+            "width": 12,
+            "result": "READ"
+          },
+          {
+            "resource": 3,
+            "width": 0,
+            "result": "IndexSizeError"
+          }
+        ],
+        "lifecycle": [
+          {
+            "phase": "setup",
+            "resource": 1,
+            "width": 8,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 1,
+            "width": 0,
+            "connected": false
+          },
+          {
+            "phase": "setup",
+            "resource": 2,
+            "width": 12,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 2,
+            "width": 0,
+            "connected": false
+          },
+          {
+            "phase": "setup",
+            "resource": 3,
+            "width": 20,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 3,
+            "width": 0,
+            "connected": false
+          }
+        ],
+        "cancelled": 0,
+        "pending": 0
+      },
+      "candidate": {
+        "records": [
+          {
+            "resource": 2,
+            "width": 12,
+            "result": "READ"
+          }
+        ],
+        "lifecycle": [
+          {
+            "phase": "setup",
+            "resource": 1,
+            "width": 8,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 1,
+            "width": 0,
+            "connected": false
+          },
+          {
+            "phase": "setup",
+            "resource": 2,
+            "width": 12,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 2,
+            "width": 0,
+            "connected": false
+          },
+          {
+            "phase": "setup",
+            "resource": 3,
+            "width": 20,
+            "connected": false
+          },
+          {
+            "phase": "cleanup",
+            "resource": 3,
+            "width": 0,
+            "connected": false
+          }
+        ],
+        "cancelled": 2,
+        "pending": 0
+      }
+    },
+    {
+      "name": "native rAF ownership and cancellation",
+      "status": "PASS",
+      "kind": "RAF",
+      "baseline": {
+        "calls": 1,
+        "late": 1
+      },
+      "candidate": {
+        "calls": 1,
+        "late": 0
+      }
+    }
+  ],
+  "summary": {
+    "total": 24,
+    "passed": 24,
+    "failed": 0
+  },
+  "browserVersion": "140.0.7339.16",
+  "externalRequestsBlocked": [],
+  "pageErrors": [],
+  "scope": "INDEPENDENT_LOCAL_SYNTHETIC_NOT_ORIGINAL_CLEANUP"
+}

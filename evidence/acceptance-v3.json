@@ -410,7 +410,7 @@
       "originalProductionFix": "NOT_TESTED",
       "candidateIntegration": "NONE",
       "deployment": "NONE",
-      "metadataTracking": "PENDING_EXACT_TRANSFER"
+      "metadataTracking": "TRACKED_EXACT_2_OF_2"
     }
   },
   "components": "HOLD",
