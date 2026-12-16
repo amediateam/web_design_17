@@ -1,0 +1,31 @@
+name: V2 AST architecture evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v2-architecture.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  architecture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: |
+          echo 'f3bb64de4b1ab9231e433b00950accdcd8f7135a9aa98f59d8c3f2fb40ef6a28  evidence/production-audit-v1.json' | sha256sum -c -
+          echo '1f1e9f7ac58af7db187c2c351aedaca1e42036ba73244fd3fdfb5605ea8c9c95  package-lock.json' | sha256sum -c -
+      - run: npm ci --no-audit --no-fund
+      - run: npm test
+      - run: npm run build
+      - run: sha256sum -c evidence/v11-candidate.sha256
+      - run: node scripts/v2-production.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v2-architecture-metadata
+          path: evidence/v2/
+          if-no-files-found: error

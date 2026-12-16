@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSED_HOLD",
+  "basis": "V1 public scene inventory and route metadata only",
+  "boundaries": [
+    {
+      "surface": "shared shell",
+      "candidate": "src/components/Layout.tsx",
+      "requiredEvidence": "route transitions, navigation and theme behavior"
+    },
+    {
+      "surface": "nine chapter landing",
+      "candidate": "src/pages/Landing.tsx + src/components/ScenePreview.tsx",
+      "requiredEvidence": "scroll state, reveal timing and geometry"
+    },
+    {
+      "surface": "sample conversation",
+      "candidate": "src/components/ConversationDemo.tsx",
+      "requiredEvidence": "public demo input and state transitions only"
+    },
+    {
+      "surface": "audience chart",
+      "candidate": "src/components/AudienceChart.tsx",
+      "requiredEvidence": "rendered chart structure and responsive geometry"
+    },
+    {
+      "surface": "pricing/blog/legal",
+      "candidate": "src/pages/Pricing.tsx + Blog.tsx + Reference.tsx",
+      "requiredEvidence": "route-specific layout and public content rights"
+    },
+    {
+      "surface": "localization",
+      "candidate": "src/config/routes.ts",
+      "requiredEvidence": "locale URL mapping and client routing"
+    }
+  ],
+  "integration": "NONE",
+  "api": "HOLD"
+}
