@@ -337,7 +337,7 @@
         ],
         "crossRouteRafAssociation": "BOTH_THROW_TRIALS_ONE_CROSS_ROUTE_CALLBACK_EACH; CALLBACK_ID_CAUSAL_LINK_HOLD"
       },
-      "metadataTracking": "PENDING_EXACT_TRANSFER",
+      "metadataTracking": "TRACKED_EXACT_1_OF_1",
       "candidateIntegration": "NONE",
       "deployment": "NONE"
     }

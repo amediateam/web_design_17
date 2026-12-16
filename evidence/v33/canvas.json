@@ -1,0 +1,4478 @@
+{
+  "summary": {
+    "planned": 12,
+    "attempted": 12,
+    "http200": 12,
+    "instrumented": 6,
+    "uninstrumented": 6,
+    "completed": 12,
+    "exceptions": 5,
+    "allPageErrors": 5,
+    "readbacks": 12,
+    "capturedReadbacks": 12,
+    "throws": 2,
+    "chunkMatched": 12,
+    "stop": null
+  },
+  "rows": [
+    {
+      "config": {
+        "dwell": 0,
+        "instrument": false,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 193
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 229
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 48
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 3
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 164.29999999999927,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 208.40000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 498.2000000000007,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 600.2000000000007,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 680.2999999999993,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1436.5000000000036,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 0,
+        "instrument": true,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 168
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 215
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 59
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 1
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 163.3000000000029,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 191.5,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 478.59999999999854,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 581.5,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 664.7000000000044,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1419.5999999999985,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 1,
+        "throws": [],
+        "readbacks": [
+          {
+            "t": 1064.7,
+            "route": "/en/",
+            "canvas": {
+              "id": 5,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 117,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.2,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.2,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 117.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 123.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 478.4,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 478.5,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 583.9,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 607.5,
+            "route": "/en/",
+            "kind": "added",
+            "id": 3,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 607.5,
+            "route": "/en/",
+            "kind": "added",
+            "id": 4,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1067.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 3,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1067.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 3,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1069.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 4,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1069.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 4,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 42,
+          "fired": 41,
+          "cancelled": 0,
+          "active": 1,
+          "afterRoute": 0
+        },
+        "dropped": 0
+      }
+    },
+    {
+      "config": {
+        "dwell": 100,
+        "instrument": false,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 185
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 190
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 25
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 3
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 0
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 177.40000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 297.90000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 529.7000000000044,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 632.5999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 706.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1466.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 100,
+        "instrument": true,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 241
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 90
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 22
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 2
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 0
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 235.5,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 396.40000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 520.5999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 622.3000000000029,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 655.0999999999985,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1410.7000000000044,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 1,
+        "throws": [],
+        "readbacks": [
+          {
+            "t": 1105.8,
+            "route": "/en/",
+            "canvas": {
+              "id": 5,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 186,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 186.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 191,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 520.4,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 520.4,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 624.7,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 648.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 3,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 648.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 4,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1108.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 3,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1108.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 3,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1110.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 4,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1110.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 4,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 38,
+          "fired": 37,
+          "cancelled": 0,
+          "active": 1,
+          "afterRoute": 0
+        },
+        "dropped": 0
+      }
+    },
+    {
+      "config": {
+        "dwell": 1000,
+        "instrument": false,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 174
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 90
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 25
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 2
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [
+        {
+          "phase": "forward",
+          "name": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "frames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 166.1999999999971,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 1174.699999999997,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 1301.0999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 1404.5,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 1475.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 2231.800000000003,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 1000,
+        "instrument": true,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 147
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 79
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 71
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 1
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [
+        {
+          "phase": "forward",
+          "name": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "frames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 141.3000000000029,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 1147.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 1308.2000000000044,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 1410.4000000000015,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 1489.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 2245.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 3,
+        "throws": [
+          {
+            "t": 1316.4,
+            "route": "/en/pricing/",
+            "canvas": {
+              "id": 4,
+              "w": 0,
+              "h": 0,
+              "connected": false
+            },
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "name": "IndexSizeError",
+            "frames": [
+              {
+                "path": "/assets/chunks/chunk-CoDiWo7h.js",
+                "line": 1,
+                "column": 6152
+              },
+              {
+                "path": "/assets/chunks/chunk-CoDiWo7h.js",
+                "line": 1,
+                "column": 11238
+              }
+            ]
+          }
+        ],
+        "readbacks": [
+          {
+            "t": 722.7,
+            "route": "/en/",
+            "canvas": {
+              "id": 3,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          },
+          {
+            "t": 1316.4,
+            "route": "/en/pricing/",
+            "canvas": {
+              "id": 4,
+              "w": 0,
+              "h": 0,
+              "connected": false
+            },
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "t": 1891.9,
+            "route": "/en/",
+            "canvas": {
+              "id": 7,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 100,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.2,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.2,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 107,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 725.7,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 725.7,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 775.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 775.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1308,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": false
+          },
+          {
+            "t": 1308,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": false
+          },
+          {
+            "t": 1412.7,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 1438.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 5,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1438.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 6,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1893.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 5,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1893.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 5,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 1895.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 6,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1895.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 6,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 83,
+          "fired": 80,
+          "cancelled": 2,
+          "active": 1,
+          "afterRoute": 1
+        },
+        "dropped": 0
+      }
+    },
+    {
+      "config": {
+        "dwell": 2500,
+        "instrument": false,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 126
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 59
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 31
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 4
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 0
+        }
+      },
+      "errors": [
+        {
+          "phase": "forward",
+          "name": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "frames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 118.09999999999854,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 2628,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 2728.699999999997,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 2831.0999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 2866.699999999997,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 3627,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 2500,
+        "instrument": true,
+        "resize": false,
+        "backDwell": 100
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 138
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 70
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 48
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 7
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 0
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 130.90000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 2640.9000000000015,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 2769.300000000003,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 2874.100000000006,
+          "route": "/en/pricing/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 2974.5,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 3731.800000000003,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 2,
+        "throws": [],
+        "readbacks": [
+          {
+            "t": 703,
+            "route": "/en/",
+            "canvas": {
+              "id": 3,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          },
+          {
+            "t": 3365.9,
+            "route": "/en/",
+            "canvas": {
+              "id": 6,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 81.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 81.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 81.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 81.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 81.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 81.8,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 82.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 82.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 82.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 82.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 82.5,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 88.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 706.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 706.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 761.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 761.1,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 2769.1,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": false
+          },
+          {
+            "t": 2769.1,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": false
+          },
+          {
+            "t": 2881.2,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 2910.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 4,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 2910.6,
+            "route": "/en/",
+            "kind": "added",
+            "id": 5,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 3367.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 4,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 3367.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 4,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 3369.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 5,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 3369.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 5,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 174,
+          "fired": 172,
+          "cancelled": 1,
+          "active": 1,
+          "afterRoute": 0
+        },
+        "dropped": 0
+      }
+    },
+    {
+      "config": {
+        "dwell": 100,
+        "instrument": false,
+        "resize": true,
+        "backDwell": 0
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 298
+        },
+        "resize": {
+          "status": "PASS",
+          "elapsedMs": 111
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 60
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 47
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 3
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 291.09999999999854,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 453.90000000000146,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "after-resize",
+          "t": 564.0999999999985,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 695.3000000000029,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 704.5999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 805.3000000000029,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1562.5,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1200,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 100,
+        "instrument": true,
+        "resize": true,
+        "backDwell": 0
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 145
+        },
+        "resize": {
+          "status": "PASS",
+          "elapsedMs": 80
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 67
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 40
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 2
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 138.39999999999418,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 330.8999999999942,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "after-resize",
+          "t": 411.79999999999563,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 538.0999999999985,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 555.8999999999942,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 649.0999999999985,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 1406.5999999999985,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1200,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 1,
+        "throws": [],
+        "readbacks": [
+          {
+            "t": 1049.8,
+            "route": "/en/",
+            "canvas": {
+              "id": 5,
+              "w": 1280,
+              "h": 720,
+              "connected": false
+            },
+            "args": [
+              0,
+              465,
+              1280,
+              192
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 98.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 98.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 98.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 98.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 98.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 98.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 99,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 99,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 99,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 99,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 99,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 103.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 104,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 104,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 104,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 104,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 104,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 369.8,
+            "route": "/en/",
+            "kind": "viewport-resize",
+            "w": 1280,
+            "h": 720
+          },
+          {
+            "t": 537.8,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 537.8,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": false
+          },
+          {
+            "t": 561.9,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 592.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 3,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 592.7,
+            "route": "/en/",
+            "kind": "added",
+            "id": 4,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1052.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 3,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1052.4,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 3,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1054.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 4,
+            "w": 1200,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1054.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 4,
+            "w": 1200,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 44,
+          "fired": 43,
+          "cancelled": 0,
+          "active": 1,
+          "afterRoute": 0
+        },
+        "dropped": 0
+      }
+    },
+    {
+      "config": {
+        "dwell": 1000,
+        "instrument": false,
+        "resize": true,
+        "backDwell": 0
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 201
+        },
+        "resize": {
+          "status": "PASS",
+          "elapsedMs": 67
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 69
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 38
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 4
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 0
+        }
+      },
+      "errors": [
+        {
+          "phase": "forward",
+          "name": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "frames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 192.89999999999418,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "before-navigation",
+          "t": 1204.199999999997,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "after-resize",
+          "t": 1266,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 1390.199999999997,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 1410.5,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 1451.199999999997,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 2210.899999999994,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1200,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200
+    },
+    {
+      "config": {
+        "dwell": 1000,
+        "instrument": true,
+        "resize": true,
+        "backDwell": 0
+      },
+      "stages": {
+        "load": {
+          "status": "PASS",
+          "elapsedMs": 145
+        },
+        "resize": {
+          "status": "PASS",
+          "elapsedMs": 60
+        },
+        "click": {
+          "status": "PASS",
+          "elapsedMs": 75
+        },
+        "forward": {
+          "status": "PASS",
+          "elapsedMs": 21
+        },
+        "back": {
+          "status": "PASS",
+          "elapsedMs": 2
+        },
+        "return": {
+          "status": "PASS",
+          "elapsedMs": 1
+        }
+      },
+      "errors": [
+        {
+          "phase": "forward",
+          "name": "IndexSizeError",
+          "digest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+          "frames": [
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 6152
+            },
+            {
+              "path": "/assets/chunks/chunk-CoDiWo7h.js",
+              "line": 1,
+              "column": 11238
+            }
+          ]
+        }
+      ],
+      "chunkHashes": [
+        {
+          "sha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+          "bytes": 12461,
+          "baselineMatch": true
+        }
+      ],
+      "snapshots": [
+        {
+          "label": "domcontentloaded",
+          "t": 127.09999999999854,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 0
+        },
+        {
+          "label": "before-navigation",
+          "t": 1144.5999999999985,
+          "route": "/en/",
+          "viewport": [
+            1440,
+            900
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1440,
+              "h": 900,
+              "connected": true,
+              "rect": {
+                "w": 1440,
+                "h": 900
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "after-resize",
+          "t": 1201.7999999999956,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1280,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "pricing-immediate",
+          "t": 1327.8999999999942,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "pricing-before-back",
+          "t": 1353.8999999999942,
+          "route": "/en/pricing/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [],
+          "react": 1
+        },
+        {
+          "label": "return-immediate",
+          "t": 1388.7999999999956,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 300,
+              "h": 150,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        },
+        {
+          "label": "return-settled",
+          "t": 2145.699999999997,
+          "route": "/en/",
+          "viewport": [
+            1280,
+            720
+          ],
+          "nav": 1,
+          "canvas": [
+            {
+              "w": 1280,
+              "h": 720,
+              "connected": true,
+              "rect": {
+                "w": 1280,
+                "h": 720
+              }
+            },
+            {
+              "w": 1200,
+              "h": 320,
+              "connected": true,
+              "rect": {
+                "w": 1200,
+                "h": 320
+              }
+            }
+          ],
+          "react": 1
+        }
+      ],
+      "network": {
+        "blocked": 2,
+        "documents": 1
+      },
+      "http": 200,
+      "trace": {
+        "calls": 4,
+        "throws": [
+          {
+            "t": 1335.9,
+            "route": "/en/pricing/",
+            "canvas": {
+              "id": 5,
+              "w": 0,
+              "h": 0,
+              "connected": false
+            },
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "name": "IndexSizeError",
+            "frames": [
+              {
+                "path": "/assets/chunks/chunk-CoDiWo7h.js",
+                "line": 1,
+                "column": 6152
+              },
+              {
+                "path": "/assets/chunks/chunk-CoDiWo7h.js",
+                "line": 1,
+                "column": 11238
+              }
+            ]
+          }
+        ],
+        "readbacks": [
+          {
+            "t": 746.7,
+            "route": "/en/",
+            "canvas": {
+              "id": 3,
+              "w": 1440,
+              "h": 900,
+              "connected": false
+            },
+            "args": [
+              0,
+              555,
+              1440,
+              298
+            ]
+          },
+          {
+            "t": 1197.8,
+            "route": "/en/",
+            "canvas": {
+              "id": 4,
+              "w": 1280,
+              "h": 720,
+              "connected": false
+            },
+            "args": [
+              0,
+              465,
+              1280,
+              192
+            ]
+          },
+          {
+            "t": 1335.9,
+            "route": "/en/pricing/",
+            "canvas": {
+              "id": 5,
+              "w": 0,
+              "h": 0,
+              "connected": false
+            },
+            "args": [
+              0,
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "t": 1835.6,
+            "route": "/en/",
+            "canvas": {
+              "id": 8,
+              "w": 1280,
+              "h": 720,
+              "connected": false
+            },
+            "args": [
+              0,
+              465,
+              1280,
+              192
+            ]
+          }
+        ],
+        "events": [
+          {
+            "t": 92.1,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.2,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 92.9,
+            "route": "/en/",
+            "kind": "added",
+            "id": 1,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.3,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 100.4,
+            "route": "/en/",
+            "kind": "added",
+            "id": 2,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 749.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 749.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 1,
+            "w": 1440,
+            "h": 900,
+            "connected": true
+          },
+          {
+            "t": 818.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 818.2,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1160.4,
+            "route": "/en/",
+            "kind": "viewport-resize",
+            "w": 1280,
+            "h": 720
+          },
+          {
+            "t": 1199.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 1,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1199.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 1,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1327.7,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 1,
+            "w": 1280,
+            "h": 720,
+            "connected": false
+          },
+          {
+            "t": 1327.7,
+            "route": "/en/pricing/",
+            "kind": "removed",
+            "id": 2,
+            "w": 1280,
+            "h": 320,
+            "connected": false
+          },
+          {
+            "t": 1356.7,
+            "route": "/en/",
+            "kind": "popstate"
+          },
+          {
+            "t": 1382.5,
+            "route": "/en/",
+            "kind": "added",
+            "id": 6,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1382.5,
+            "route": "/en/",
+            "kind": "added",
+            "id": 7,
+            "w": 300,
+            "h": 150,
+            "connected": true
+          },
+          {
+            "t": 1836.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 6,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1836.8,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 6,
+            "w": 1280,
+            "h": 720,
+            "connected": true
+          },
+          {
+            "t": 1838.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "width",
+            "id": 7,
+            "w": 1200,
+            "h": 320,
+            "connected": true
+          },
+          {
+            "t": 1838.5,
+            "route": "/en/",
+            "kind": "attribute",
+            "attribute": "height",
+            "id": 7,
+            "w": 1200,
+            "h": 320,
+            "connected": true
+          }
+        ],
+        "raf": {
+          "scheduled": 78,
+          "fired": 75,
+          "cancelled": 2,
+          "active": 1,
+          "afterRoute": 1
+        },
+        "dropped": 0
+      }
+    }
+  ],
+  "limitations": [
+    "Matched public resources only, no source persisted.",
+    "Uninstrumented controls do not wrap browser methods; instrumented runs may alter timing.",
+    "MutationObserver records DOM removal, not proof of React unmount callback.",
+    "Readback observations are capped; calls counted separately.",
+    "No raw exception messages, no authentication or mutation requests."
+  ]
+}
