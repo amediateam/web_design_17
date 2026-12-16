@@ -1,0 +1,46 @@
+name: V3.7 observer lifecycle laboratory and historical phase probe
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v37-lab.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  laboratory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify historical evidence
+        run: |
+          for pair in 'v2 v2-artifact' 'v3 v3-static' 'v31 v31-browser' 'v32 v32-isolation' 'v33 v33-canvas' 'v34 v34-lab' 'v35 v35-ownership' 'v36 v36-async'; do
+            read -r folder manifest <<< "$pair"
+            (cd "evidence/$folder" && sha256sum -c "../$manifest.sha256")
+          done
+          npm ci --no-audit --no-fund
+      - name: Protected candidate build
+        run: |
+          npm run build
+          sha256sum -c evidence/v11-candidate.sha256
+      - name: Laboratory unit tests
+        run: node --test lab/v37/unit.test.mjs
+      - name: Isolated Chromium
+        run: |
+          mkdir -p /tmp/patensify-playwright
+          npm install --prefix /tmp/patensify-playwright --no-audit --no-fund --save-exact playwright@1.55.0
+          /tmp/patensify-playwright/node_modules/.bin/playwright install chromium --only-shell
+      - run: node scripts/v37-browser.mjs
+      - name: Targeted matched original phase probe
+        if: always()
+        run: node scripts/v37-phase.mjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v37-local-lab-evidence
+          path: evidence/v37/
+          if-no-files-found: error

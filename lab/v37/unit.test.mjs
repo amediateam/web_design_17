@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {createObserverOwner} from './observer-owner.mjs';
+import {manualObservers,entry} from './manual-observer.mjs';
+function fixture(){const f=manualObservers(),seen=[],o=createObserverOwner({createObserver:f.createObserver,onEntries:(e,ob,g)=>seen.push({e,g})});return {f,seen,o}}
+test('valid target entries forwarded unchanged',()=>{const {f,seen,o}=fixture(),t={isConnected:true},e=entry(t,10,20);o.start(t);f.instances[0].deliver([e]);assert.equal(seen[0].e[0],e)});
+test('detached observed target rejected before processing',()=>{const {f,seen,o}=fixture(),t={isConnected:true};o.start(t);t.isConnected=false;f.instances[0].deliver([entry(t,10,10)]);assert.equal(seen.length,0)});
+test('zero width and height rejected, recovery accepted',()=>{const {f,seen,o}=fixture(),t={isConnected:true};o.start(t);for(const [w,h] of [[0,1],[1,0],[0,0],[3,4]])f.instances[0].deliver([entry(t,w,h)]);assert.equal(seen.length,1)});
+test('wrong target filtered from mixed entries',()=>{const {f,seen,o}=fixture(),t={isConnected:true},u={isConnected:true};o.start(t);f.instances[0].deliver([entry(u,1,1),entry(t,2,3)]);assert.equal(seen[0].e.length,1)});
+test('replacement rejects stale generation even same target',()=>{const {f,seen,o}=fixture(),t={isConnected:true};const a=o.start(t),b=o.start(t);assert.notEqual(a,b);f.instances[0].deliver([entry(t,1,1)]);f.instances[1].deliver([entry(t,2,2)]);assert.equal(seen.length,1);assert.equal(seen[0].g,b);assert.equal(f.instances[0].disconnects,1)});
+test('stop rejects late delivery and allows restart',()=>{const {f,seen,o}=fixture(),t={isConnected:true};o.start(t);o.stop();o.stop();f.instances[0].deliver([entry(t,1,1)]);assert.equal(seen.length,0);assert.equal(f.instances[0].disconnects,1);o.start(t);assert.equal(o.generation(),2)});
+test('dispose idempotent and terminal',()=>{const {f,seen,o}=fixture(),t={isConnected:true};o.start(t);o.dispose();o.dispose();f.instances[0].deliver([entry(t,1,1)]);assert.equal(seen.length,0);assert.equal(f.instances[0].disconnects,1);assert.throws(()=>o.start(t))});
+test('callback failure propagates unchanged',()=>{const f=manualObservers(),error=Error('native processing failure'),o=createObserverOwner({createObserver:f.createObserver,onEntries(){throw error}}),t={isConnected:true};o.start(t);assert.throws(()=>f.instances[0].deliver([entry(t,1,1)]),e=>e===error)});
+test('independent owners do not cancel one another',()=>{const f=manualObservers(),t={isConnected:true};let calls=0;const a=createObserverOwner({createObserver:f.createObserver,onEntries(){calls++}}),b=createObserverOwner({createObserver:f.createObserver,onEntries(){calls++}});a.start(t);b.start(t);a.dispose();f.instances[0].deliver([entry(t,1,1)]);f.instances[1].deliver([entry(t,1,1)]);assert.equal(calls,1)});
+test('observe failure rolls back generation ownership',()=>{const e=Error('observe'),o=createObserverOwner({createObserver:()=>({observe(){throw e},disconnect(){}}),onEntries(){}});assert.throws(()=>o.start({}),x=>x===e);assert.equal(o.generation(),null)});
