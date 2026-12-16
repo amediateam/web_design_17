@@ -147,7 +147,79 @@
       "accessStop": null,
       "metadataTracking": "TRACKED_EXACT_2_OF_2"
     },
-    "scrollSettlement": "PASS_12_OF_12"
+    "scrollSettlement": "PASS_12_OF_12",
+    "v32": {
+      "status": "TARGETED_NAVIGATION_PASS_EXCEPTION_CAUSE_HOLD",
+      "run": 49783683351,
+      "job": 153373141577,
+      "analysisCommit": "61e98de0690714c3ccd05d5c7956d87444d7f896",
+      "artifact": {
+        "id": 16992137354,
+        "zipSha256": "dad3fc1192bb0777c9a2f94fbc215fe890918dac043a92fe75334ee3bd94850c",
+        "jsonSha256": "1f8498eb3b7d2dd33127769380af9d4b66214e39b9649e3efaf468dd4e7d2d8f",
+        "jsonBytes": 26856,
+        "crc": "PASS"
+      },
+      "contexts": 10,
+      "http200": 10,
+      "accessStop": null,
+      "errors": 0,
+      "navigation": {
+        "directNarrowTrials": 6,
+        "hiddenDesktopLinkTrials": 2,
+        "closedMenuOffscreenTrials": 2,
+        "footerRoundtrips": 2,
+        "openMenuRoundtrips": 2,
+        "desktopRoundtrips": 2,
+        "totalRoundtrips": 6,
+        "sameDocumentForwardAndBack": 6,
+        "timeoutStage": "ACTIONABILITY_TRIAL_BEFORE_CLICK",
+        "priorTimeoutAttribution": "MATCHING_CLOSED_MENU_OFFSCREEN_SELECTION",
+        "closedMenuY": [
+          -170,
+          -186
+        ],
+        "menuExpanded": [
+          "false",
+          "true"
+        ],
+        "openedMenuY": 132,
+        "openedMenuWidths": [
+          704,
+          342
+        ],
+        "openedMenuHeight": 48,
+        "menuBehavior": "PASS_OPEN_AND_PRICING_ROUNDTRIP_2_OF_2",
+        "fullMenuParity": "HOLD",
+        "pointerInterception": "NOT_ESTABLISHED",
+        "responsivePricing": "PASS_VIA_FOOTER_AND_OPEN_MENU_4_OF_4"
+      },
+      "exception": {
+        "historical": "IndexSizeError",
+        "path": "/assets/chunks/chunk-CoDiWo7h.js",
+        "chunkSha256": "3e5dbd627b4cbcf98cf162bbb43df32ab452ace4c804634c6518f66882cac918",
+        "baselineMatch": true,
+        "stackOperation": {
+          "line": 1,
+          "column": 6152,
+          "callee": "getImageData",
+          "argumentCount": 4
+        },
+        "caller": {
+          "line": 1,
+          "column": 11238,
+          "argumentCount": 0
+        },
+        "instrumentedTrials": 2,
+        "reproductions": 0,
+        "capturedThrows": 0,
+        "operationAttribution": "PASS_STATIC_STACK_MATCH",
+        "rootCause": "HOLD_NO_RUNTIME_ARGUMENTS",
+        "instrumentationTimingCaveat": true
+      },
+      "metadataTracking": "PENDING_EXACT_TRANSFER",
+      "candidateIntegration": "NONE"
+    }
   },
   "components": "HOLD",
   "deployment": "NONE",
