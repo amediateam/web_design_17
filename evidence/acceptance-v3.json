@@ -73,13 +73,81 @@
     "scrollSamples": 12,
     "pricingSameDocument": 1,
     "pricingTimeouts": 2,
-    "faq": "HOLD_NO_NATIVE_DETAILS",
+    "faq": "PASS_FIRST_CONTROL_3_OF_3",
     "pageErrors": [
       1,
       0,
       0
     ],
-    "retry": "TARGETED_PENDING"
+    "retry": "COMPLETED_TARGETED_PARTIAL_HOLD",
+    "targeted": {
+      "run": 49781855642,
+      "job": 153366842621,
+      "ci": "SUCCESS",
+      "artifact": 16992915433,
+      "zipSha256": "6b5c009d31168bc4d28df16087e540f138678496189bbac77cba366cc2fbfd89",
+      "crc": "PASS",
+      "jsonSha256": "2fb78d7c5fe063ae17a02ef904d7bcf2a63baf949ec0efb4519251a666076123",
+      "historicalJsonSha256": "334ee5f4dcb6a1da1793c9e3cf54de67c2034169108d7f2f0605c96c889370e3",
+      "historicalJsonByteIdentical": true,
+      "viewports": 3,
+      "http200": 3,
+      "reactContainerSettled": 3,
+      "pageContext": 3,
+      "faq": {
+        "status": "PASS_OBSERVED_FIRST_CONTROL_3_OF_3",
+        "questionButtonsPerViewport": 6,
+        "transition": [
+          "true",
+          "false",
+          "true"
+        ],
+        "allQuestionsParity": "HOLD"
+      },
+      "scroll": {
+        "status": "PASS_12_OF_12_TARGET_COORDINATES",
+        "targets": 12,
+        "stable": 12,
+        "maxDeltaPx": 0,
+        "samples": 127,
+        "headerYZero": 12,
+        "animationParity": "HOLD"
+      },
+      "pricing": {
+        "desktop": "PASS_SAME_DOCUMENT_FORWARD_AND_RETURN_ROUTE",
+        "tablet": "HOLD_TIMEOUT",
+        "mobile": "HOLD_TIMEOUT",
+        "linksPerViewport": 3,
+        "visiblePerViewport": 2,
+        "menu": "HOLD_NOT_EXERCISED",
+        "timeoutStage": "HOLD_NOT_SEPARATELY_RECORDED",
+        "timeoutDigest": "708bf421a081f5cde7ee0600db2b9752516cf5974e7386155e106bc682fc9b53"
+      },
+      "errors": {
+        "desktop": 1,
+        "tablet": 0,
+        "mobile": 0,
+        "repeatedDesktopDigest": "33a05e5f1c272e6cf5ca65c626fd34cc171028636c535ba6f6189fef8cfb8b3b",
+        "kind": "IndexSizeError",
+        "phase": "navigation",
+        "stack": [
+          {
+            "path": "/assets/chunks/chunk-CoDiWo7h.js",
+            "line": 1,
+            "column": 6152
+          },
+          {
+            "path": "/assets/chunks/chunk-CoDiWo7h.js",
+            "line": 1,
+            "column": 11238
+          }
+        ],
+        "attribution": "STACK_LOCATION_CONFIRMED_CAUSE_HOLD"
+      },
+      "accessStop": null,
+      "metadataTracking": "PENDING_EXACT_TRANSFER"
+    },
+    "scrollSettlement": "PASS_12_OF_12"
   },
   "components": "HOLD",
   "deployment": "NONE",

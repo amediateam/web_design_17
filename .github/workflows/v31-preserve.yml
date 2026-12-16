@@ -1,0 +1,43 @@
+name: V3.1 preserve exact browser evidence
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v31-preserve.yml'
+permissions:
+  contents: write
+  actions: read
+jobs:
+  preserve:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: v31-browser-evidence
+          run-id: '49781855642'
+          github-token: ${{ github.token }}
+          path: evidence/v31
+      - name: Verify and track exact browser JSON
+        run: |
+          set -euo pipefail
+          (cd evidence/v31 && sha256sum -c ../v31-browser.sha256)
+          (cd evidence/v3 && sha256sum -c ../v3-static.sha256)
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('evidence/acceptance-v3.json')
+          a=json.loads(p.read_text())
+          a['browser']['targeted']['metadataTracking']='TRACKED_EXACT_2_OF_2'
+          p.write_text(json.dumps(a,indent=2)+'\n')
+          PY
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- evidence/v31/browser.json evidence/v31/historical-browser.json evidence/acceptance-v3.json
+          git commit -m 'V3.1: preserve both exact browser evidence JSON files'
+          git push origin HEAD:refs/heads/recovery/production-audit
