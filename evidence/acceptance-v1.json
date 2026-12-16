@@ -1,27 +1,73 @@
 {
   "status": "PARTIAL_HOLD",
-  "source": "https://patensify.com/en/",
-  "rawHtml": "NOT_ACQUIRED",
-  "localCurl": "DNS_ERROR_6",
-  "sourceMaps": {
-    "status": "HOLD",
-    "verified": 0
+  "baseline": "602c5d40ebd27d1a3b7c7e79fb6217e70fa8e1a9",
+  "workflowRun": 49776678641,
+  "ci": {
+    "jobsPassed": 2,
+    "unitPassed": 7,
+    "unitFailed": 0,
+    "prototypeBuild": "PASS",
+    "viteCandidate": "6.4.1"
   },
-  "originalBundles": {
-    "status": "HOLD",
-    "verified": 0
+  "artifacts": {
+    "production": {
+      "id": 16987489589,
+      "zipSha256": "6eda00785d892311b5ecf7b8c61efae91ef94b9dadbe98f36928c636be7c6817",
+      "fileSha256": "f3bb64de4b1ab9231e433b00950accdcd8f7135a9aa98f59d8c3f2fb40ef6a28"
+    },
+    "candidate": {
+      "id": 16986699392,
+      "zipSha256": "6b5368909280e17add039bc4012abebe6fc45ed2c959d5d8997ceb99ca279be5",
+      "lockSha256": "1f1e9f7ac58af7db187c2c351aedaca1e42036ba73244fd3fdfb5605ea8c9c95"
+    },
+    "zipIntegrity": "PASS_INDEPENDENT"
   },
-  "originalModules": {
-    "status": "HOLD",
-    "verified": 0
+  "production": {
+    "records": 94,
+    "http200": 53,
+    "http404": 41,
+    "http403": 0,
+    "http429": 0,
+    "html": 10,
+    "metadata": 2,
+    "js": 39,
+    "entries": 13,
+    "pageEntries": 10,
+    "clientRoutingEntries": 3,
+    "chunks": 26,
+    "css": 2,
+    "jsBytes": 1268241,
+    "cssBytes": 231132,
+    "htmlBytes": 1225026,
+    "reportedSha256": 53,
+    "uniqueReportedSha256": 52,
+    "originalResourceBytesRetained": false,
+    "sourceMap": {
+      "status": "NOT_FOUND_IN_AUDITED_SURFACE",
+      "checkedSibling": 41,
+      "valid": 0,
+      "missing": 41
+    },
+    "graph": {
+      "records": 271,
+      "htmlAsset": 114,
+      "heuristicImports": 116,
+      "mapSibling": 41,
+      "unrecordedTargets": 0,
+      "astStatus": "HOLD"
+    }
   },
-  "originalFramework": "UNKNOWN",
-  "candidateFramework": "React + Vite + TypeScript",
-  "webObservedChapters": 9,
-  "webObservedRoutes": 10,
-  "prototype": "INFERRED_INDEPENDENT",
-  "build": "NOT_RUN",
-  "browserParity": "NOT_RUN",
+  "originalFramework": {
+    "status": "INFERRED_HOLD",
+    "candidate": "Vike/Vite-style client routing based on filenames only"
+  },
+  "originalModules": "HOLD",
   "apiParity": "HOLD",
+  "browserParity": "NOT_RUN",
+  "lockfile": {
+    "status": "VERIFIED_ARTIFACT_NOT_YET_TRACKED",
+    "bytes": 63235,
+    "packages": 124
+  },
   "deployment": "NONE"
 }

@@ -1,7 +1,5 @@
 name: Recovery V1 evidence
 on:
-  push:
-    branches: [recovery/production-audit]
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,7 +27,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: npm install --no-audit --no-fund
+      - run: npm ci --no-audit --no-fund
       - run: npm run build
       - uses: actions/upload-artifact@v4
         with:

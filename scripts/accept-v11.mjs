@@ -1,0 +1,6 @@
+import {readFile,writeFile} from 'node:fs/promises';
+const file='evidence/acceptance-v1.json';const a=JSON.parse(await readFile(file,'utf8'));const f=JSON.parse(await readFile('evidence/framework-v11.json','utf8'));
+a.lockfile.status='TRACKED_CANDIDATE_VERIFIED_WITH_NPM_CI';a.ci.reproducibleCandidateBuild='PASS_8_OF_8';a.originalFramework={status:f.status,vikeEvidence:f.vikeEvidence,viteEvidence:f.viteEvidence,reactEvidence:f.reactEvidence,baselineMatched:f.baselineMatched,exactVersion:'HOLD'};a.evidenceFiles={production:'evidence/production-audit-v1.json',framework:'evidence/framework-v11.json'};a.promotionRun=process.env.GITHUB_RUN_ID;
+await writeFile(file,JSON.stringify(a,null,2)+'\n');
+const doc='RECOVERY_V1.md';const previous=await readFile(doc,'utf8');
+await writeFile(doc,previous+'\n## V1.1 exact evidence promotion\nHistorical audit JSON and lockfile validated against independently checked SHA-256. npm ci and TypeScript/Vite build PASS; 8/8 candidate dist files byte-identical to historical archive. Framework report: '+f.status+'; matched '+f.baselineMatched+'/'+3+' previously observed resources; Vike '+f.vikeEvidence+', Vite marker '+f.viteEvidence+', React marker '+f.reactEvidence+'. Exact versions and original module graph remain HOLD. Workflow '+process.env.GITHUB_RUN_ID+'.\n');

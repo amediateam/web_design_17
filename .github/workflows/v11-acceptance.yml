@@ -1,0 +1,70 @@
+name: V1.1 exact evidence acceptance
+on:
+  push:
+    branches: [recovery/production-audit]
+    paths:
+      - '.github/workflows/v11-acceptance.yml'
+permissions:
+  actions: read
+  contents: write
+concurrency:
+  group: v11-evidence-promotion
+  cancel-in-progress: false
+jobs:
+  acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: production-audit-metadata
+          run-id: '49776678641'
+          github-token: ${{ github.token }}
+          path: /tmp/patensify-v11-audit
+      - uses: actions/download-artifact@v4
+        with:
+          name: candidate-build-evidence
+          run-id: '49776678641'
+          github-token: ${{ github.token }}
+          path: /tmp/patensify-v11-candidate
+      - name: Verify and preserve historical metadata
+        run: |
+          set -euo pipefail
+          echo 'f3bb64de4b1ab9231e433b00950accdcd8f7135a9aa98f59d8c3f2fb40ef6a28  /tmp/patensify-v11-audit/production-audit.json' | sha256sum -c -
+          (cd /tmp/patensify-v11-candidate && sha256sum -c "$GITHUB_WORKSPACE/evidence/v11-candidate.sha256")
+          cp /tmp/patensify-v11-audit/production-audit.json evidence/production-audit-v1.json
+          cp /tmp/patensify-v11-candidate/package-lock.json package-lock.json
+      - run: npm ci --no-audit --no-fund
+      - run: npm run build
+      - name: Compare exact candidate output
+        run: |
+          sha256sum -c evidence/v11-candidate.sha256
+          diff <(find dist -type f | sort) <(cd /tmp/patensify-v11-candidate && find dist -type f | sort)
+      - name: Targeted public framework signatures
+        run: node scripts/framework-fingerprint.mjs
+      - run: node scripts/accept-v11.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v11-verified-evidence
+          path: |
+            evidence/production-audit-v1.json
+            evidence/framework-v11.json
+            evidence/acceptance-v1.json
+            package-lock.json
+            RECOVERY_V1.md
+      - name: Commit exact verified evidence (fast-forward only)
+        run: |
+          set -euo pipefail
+          git fetch origin recovery/production-audit
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- package-lock.json evidence/production-audit-v1.json evidence/framework-v11.json evidence/acceptance-v1.json RECOVERY_V1.md
+          git commit -m 'V1.1: preserve verified artifact lock and framework evidence'
+          git push origin HEAD:refs/heads/recovery/production-audit
