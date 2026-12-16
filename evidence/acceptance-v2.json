@@ -1,0 +1,106 @@
+{
+  "status": "PARTIAL_HOLD",
+  "baseline": "e193b7994c6c1f92d1e5cc4f98513e6a54695764",
+  "analysisCommit": "83680151f2ff3cc7bc50479c08d8f112e2617ec6",
+  "run": 49779517640,
+  "job": 153358801567,
+  "artifact": {
+    "id": 16989545785,
+    "sha256": "f1122ce4c7a8a4ef9c9c50e09df2f43cc34ce7870e9d00e6c405eacb6e2f98bf",
+    "crc": "PASS",
+    "fileCount": 4
+  },
+  "baselineProtection": {
+    "historicalUnitTests": 7,
+    "newUnitTests": 8,
+    "totalPassed": 15,
+    "failed": 0,
+    "buildExact": 8,
+    "lockfile": "PASS",
+    "historicalReport": "PASS",
+    "sourceMapReprobes": 0
+  },
+  "production": {
+    "requests": 51,
+    "http200": 51,
+    "matchedJS": 39,
+    "matchedCSS": 2,
+    "changedHTML": 10,
+    "parseFailures": 0,
+    "ast": {
+      "functions": 5581,
+      "calls": 17342,
+      "topLevelStatements": 1244,
+      "exportDeclarations": 36,
+      "exportSpecifiers": 174,
+      "staticImports": 116,
+      "dynamicLiteral": 140,
+      "dynamicComputed": 0
+    },
+    "graph": {
+      "historicalConfirmed": 116,
+      "historicalUnconfirmed": 0,
+      "edges": 256,
+      "uniquePairs": 255,
+      "newPairs": 139,
+      "knownTargetEdges": 126,
+      "outsideInventoryEdges": 130,
+      "uniqueNewTargets": 129
+    },
+    "contexts": {
+      "routers": 3,
+      "routePages": 10,
+      "dynamicImportsPerRouter": 46,
+      "sharedDynamicImports": 2
+    }
+  },
+  "framework": {
+    "vike": "STATIC_SIGNATURES_CONFIRMED",
+    "vite": "STATIC_SIGNATURES_CONFIRMED",
+    "react": "STATIC_SIGNATURES_CONFIRMED",
+    "hydrateRootCalls": 2,
+    "duplicateRuntimeChunks": true,
+    "actualHydration": "HOLD",
+    "exactVersions": "HOLD",
+    "routeExecution": "HOLD"
+  },
+  "css": {
+    "rules": [
+      1403,
+      1333
+    ],
+    "declarations": [
+      2478,
+      2358
+    ],
+    "customProperties": [
+      211,
+      209
+    ],
+    "sharedTokenNames": 209,
+    "identicalSharedValueSets": 194,
+    "fontFaces": [
+      3,
+      3
+    ],
+    "keyframes": [
+      46,
+      46
+    ],
+    "mediaQueries": [
+      19,
+      19
+    ],
+    "breakpointExtraction": "HOLD_NO_WIDTHS_EXTRACTED"
+  },
+  "components": {
+    "status": "PROPOSED_HOLD",
+    "integrated": 0,
+    "reason": "Static metadata cannot prove component boundaries, props or runtime behavior"
+  },
+  "sourceMaps": "V1_BOUNDED_DISCOVERY_COMPLETE_NOT_REPEATED",
+  "browserParity": "NOT_RUN",
+  "apiParity": "HOLD",
+  "deployment": "NONE",
+  "metadataTracking": "PENDING_EXACT_TRANSFER"
+}
